@@ -25,11 +25,29 @@ et prix fournisseur.
 | `BOM.csv` | nomenclature exportée, avec références et prix |
 | `two_ax_PCB.pdf` | schémas complets au format PDF, lisibles sans Altium |
 
-Les bibliothèques Altium (symboles, empreintes, modèles 3D) ne sont pas dans ce
-dossier : elles vivent dans le dépôt matériel d'origine, aux côtés du dossier
-`ODriveHardware-master`. Les schémas et le routage s'ouvrent tout de même, les
-composants y étant embarqués ; en revanche l'ajout d'un composant neuf demande
-ces bibliothèques. Le PDF permet de relire les schémas sans Altium.
+`PCB.step` est le modèle 3D de la carte, pour l'intégration mécanique. Attention :
+il a été exporté depuis une copie antérieure du routage (juin 2026), alors que le
+`PCB.PcbDoc` de ce dossier est la révision d'août 2026. Il peut donc ne pas
+refléter le placement le plus récent.
+
+## Bibliothèques
+
+L'arborescence reproduit les chemins relatifs attendus par `two_ax_PCB.PrjPcb`,
+pour qu'Altium retrouve ses bibliothèques après clonage :
+
+- `../Altium_libs/` — `CustomComponents.SchLib` et `CustomFootprints.PcbLib`
+  (symboles et empreintes maison, référencés en `..\Altium_libs\`), plus
+  `Miscellaneous Connectors.IntLib`, `RC0603FR-073K3L.IntLib` et
+  `RESC1607X60N.PcbLib`.
+- `STMicroelectronics STM32 F4.IntLib` dans ce dossier, avec les sources
+  `.SchLib` / `.PcbLib` dans le sous-dossier du même nom.
+
+Une bibliothèque reste manquante : le projet référence `XT60 (2+4).PcbLib` trois
+niveaux au-dessus de lui (`..\..\..\`), et ce fichier n'existe dans aucune des
+deux copies du projet — il devait se trouver sur le poste d'origine. Altium
+signalera cette bibliothèque absente. Le connecteur XT60 étant déjà placé, le
+routage s'ouvre normalement ; seule la modification de cette empreinte la
+réclamerait.
 
 ## Correspondance avec le firmware
 
