@@ -28,7 +28,7 @@ Line #,Name,Description,Designator,Quantity,Manufacturer 1,Manufacturer Part Num
 "","FIDUCIAL","1mm Fiducial with 2mm soldermask, 3mm keepout","FID1, FID2, FID3, FID4","4","","","","","","",""
 "","BLM31PG601SN1L","Filter","FL1, FL2","2","Murata","BLM31PG601SN1L","Volume Production","Mouser","81-BLM31PG601SN1","0.32","0.64"
 "","M3","M3 Hole with no copper","H1, H2, H3, H4, H5, H6, H7, H8, H9, H10, H12","11","","","","","","",""
-"","UJ20-C-H-G-MSMT-4B-P16-TR","Type C, USB 2.0, 480 Mbps, 20 Vdc, 3 A, Horizontal, Mid Mount SMT, SMT Contacts, Gold Flash, 16 Pins, USB Receptacle","J1","1","Same Sky","UJ20-C-H-G-MSMT-4B-P16-TR","Volume Production","Mouser","179-CHGMSMT4BP16TR","0.46","0.46"
+"","UJ20-C-H-G-SMT-4-P16-TR","Type C, USB 2.0, 480 Mbps, 48 Vac, 5 A, Horizontal, Gold plated 3u, Surface Mount, CH 5.9mm, 16 pin, USB Receptacle","J1","1","Same Sky","UJ20-C-H-G-SMT-4-P16-TR","","","","",""
 "","Header 6","Header, 6-Pin","J2","1","Harwin","M20-7820646","Volume Production","Mouser","855-M20-7820646","1.14","1.14"
 "","Header 20","Header, 20-Pin
 do not assemble","J3","1","","","","","","",""

@@ -245,6 +245,19 @@ GUI; the WinForms fork (item 11) is kept as a lighter-weight fallback.
 
 ---
 
+### Hardware - BSR Drive v3.7 layout revision of 2026-11-03 (Halil)
+
+Merged Halil's `bsrdrive-hardware` branch (ODrive v2/v3 Altium sources,
+`BSR_controller` fabrication outputs, updated `Altium_libs`) and copied its
+newer `v3/PCB.PcbDoc` and `v3/Top.SchDoc` into `hardware/bsr-drive-v3.7/`.
+Differences with the previous layout: USB-C J1 changed to
+`UJ20-C-H-G-SMT-4-P16-TR`, USB nets renamed `USB_N`/`USB_P`, R84/R85 moved to
+the bottom side, USB routing reworked. Nothing else in the design changed.
+`two_ax_PCB.pdf`, `PCB.step` and the `BSR_controller` gerbers still predate
+this revision. See `hardware/README.md`.
+
+---
+
 ## When pushing to GitHub
 
 These commits are currently local-only on `bsr-v3.7` (the `origin` remote
