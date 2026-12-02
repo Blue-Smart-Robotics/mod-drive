@@ -1,0 +1,30 @@
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: PCB.PcbDoc   12/05/2026  17:41:51
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII Plated RoundHoles File : PCB-Plated.TXT
+ASCII Non-Plated RoundHoles File : PCB-NonPlated.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel             Hole Length           Drill Type  Via Type
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+T1      0.3mm (12mil)                                             Round             425       PTH        997.88mm (39.29inch)    -                       Regular
+T2      0.35mm (14mil)                                            Round             192       PTH        879.91mm (34.64inch)    -                       Regular
+T3      0.4mm (16mil)                                             Round             7         PTH        9.51mm (0.37inch)       -                       Regular
+T4      0.711mm (28mil)                                           Round             15        PTH        152.13mm (5.99inch)     -                       Regular
+T5      0.9mm (35mil)                                             Round             38        PTH        163.68mm (6.44inch)     -                       Regular
+T6      1.3mm (51mil)                                             Round             8         PTH        93.76mm (3.69inch)      -                       Regular
+T7      1.52mm (60mil)                                            Round             2         PTH        11.25mm (0.44inch)      -                       Regular
+T8      1.9mm (75mil)                                             Round             2         PTH        11.25mm (0.44inch)      -                       Regular
+T9      3.4mm (134mil)                                            Round             8         PTH        97.50mm (3.84inch)      -                       Regular
+T10     4.55mm (179mil)                                           Round             2         PTH        7.20mm (0.28inch)       -                       Regular
+T11     3.4mm (134mil)                                            Round             12        NPTH       330.39mm (13.01inch)    -                       Regular
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              711
+
+Two holes at same point : 2
+-----------------------
+2441,1150
+5531,1150
+
+Total Processing Time (hh:mm:ss) : 00:00:00

@@ -55,3 +55,10 @@ Les écarts entre cette carte et la référence ODrive v3.6-56V amont sont décr
 dans `BSR_CHANGELOG.md`, à la racine du dépôt — notamment le pont diviseur de
 mesure VBUS en 10k/1k (et non 18k/1k) et la surveillance du signal PWRGD des
 DRV8301 sur GPIO_7 et GPIO_8.
+
+## `ODriveHardware/`
+
+Sources matérielles de départ : conception Altium de l'ODrive v2 et v3 (révisions v3.1 à v3.5
+avec leurs nomenclatures et modèles 3D) et le projet `v3/BSR_controller`. `NOTICE` reprend l'avis de copyright et de licence MIT d'origine, à conserver.
+
+Les bibliothèques Altium communes (`hardware/Altium_libs/`) sont celles de ce jeu de sources.

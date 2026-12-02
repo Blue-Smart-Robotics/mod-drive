@@ -1,0 +1,13 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [two_ax_PCB.PrjPcb]
+   Generated File[PCB-Plated.TXT]
+   Generated File[PCB-NonPlated.TXT]
+   Generated File[PCB.LDP]
+   Generated File[PCB.DRR]
+
+
+Files Generated   : 4
+Documents Printed : 0
+
+Finished Output Generation At 17:41:51 On 12/05/2026

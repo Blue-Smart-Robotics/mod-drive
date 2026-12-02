@@ -1,0 +1,33 @@
+------------------------------------------------------------------------------------------
+Gerber File Extension Report For: PCB.GBR   12/05/2026  17:40:55
+------------------------------------------------------------------------------------------
+
+
+------------------------------------------------------------------------------------------
+Layer Extension     Layer Description                      
+------------------------------------------------------------------------------------------
+.GTO                Top Overlay                             
+.GTP                Top Paste                               
+.GTS                Top Solder                              
+.GTL                Top Layer                               
+.G1                 Layer GND                               
+.G2                 Layer Power                             
+.GBL                Bottom Layer                            
+.GBS                Bottom Solder                           
+.GBP                Bottom Paste                            
+.GBO                Bottom Overlay                          
+.GM1                Mechanical 1                            
+.GM2                Outline                                 
+.GM3                Mechanical 3                            
+.GM6                Mechanical 6                            
+.GM8                Mechanical 8                            
+.GM13               Mechanical 13                           
+.GM15               Mechanical 15                           
+.GM20               Mechanical 20                           
+.GM21               Mechanical 21                           
+.GKO                Keep-Out Layer                          
+.1                  Dielectric1                             
+.GML                Multi-Layer                             
+.2                  Dielectric 1                            
+.3                  Dielectric 2                            
+------------------------------------------------------------------------------------------
