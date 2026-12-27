@@ -46,10 +46,8 @@
 #define DEFAULT_ERROR_PIN 0
 #define DEFAULT_MIN_DC_VOLTAGE 8.0f
 
-// BSR v3.7: GPIO_7/GPIO_8 default to DIGITAL_PULL_UP instead of stock DIGITAL,
-// because they are bodge-wired to the DRV8301 PWRGD outputs (open-drain,
-// active-low) -- see drv8301 pwrgd_gpio_ in board.cpp. A board without the
-// bodge wire yet reads a harmless pulled-up HIGH.
+// GPIO_7/GPIO_8 are plain digital pins (axis 1 step/dir by default). They must
+// NOT be wired to a DRV8301: see the note above m0_gate_driver in board.cpp.
 #define DEFAULT_GPIO_MODES \
     ODriveIntf::GPIO_MODE_DIGITAL, \
     ODriveIntf::GPIO_MODE_UART_A, \
@@ -58,8 +56,8 @@
     ODriveIntf::GPIO_MODE_ANALOG_IN, \
     ODriveIntf::GPIO_MODE_ANALOG_IN, \
     ODriveIntf::GPIO_MODE_DIGITAL, \
-    ODriveIntf::GPIO_MODE_DIGITAL_PULL_UP, \
-    ODriveIntf::GPIO_MODE_DIGITAL_PULL_UP, \
+    ODriveIntf::GPIO_MODE_DIGITAL, \
+    ODriveIntf::GPIO_MODE_DIGITAL, \
     ODriveIntf::GPIO_MODE_ENC0, \
     ODriveIntf::GPIO_MODE_ENC0, \
     ODriveIntf::GPIO_MODE_DIGITAL_PULL_DOWN, \
@@ -121,18 +119,16 @@ static const float current_meas_period = CURRENT_MEAS_PERIOD;
 #define CURRENT_MEAS_HZ ( (float)(TIM_1_8_CLOCK_HZ) / (float)(2*TIM_1_8_PERIOD_CLOCKS*(TIM_1_8_RCR+1)) )
 static const int current_meas_hz = CURRENT_MEAS_HZ;
 
-// BSR v3.7 board: the VBUS_S divider is R6=10k / R7=1k (ratio (R6+R7)/R7 = 11),
-// same network as a stock v3.5/v3.6-24V board, regardless of the 56V bus this
-// board actually runs. Confirmed against the real schematic (two_ax_PCB.pdf,
-// page 1): DCBUS -> R6 (10k) -> VBUS_S -> R7 (1k) -> AGND, with C1/C106 as
-// filtering caps across R7. Do NOT use the stock >=48V value of 19.0f here -
-// that assumes an 18k/1k divider which this board does not have, and would
-// make the firmware read the bus voltage ~1.73x too HIGH, tripping spurious
-// DC_BUS_OVER_VOLTAGE errors around ~32V instead of the real ~56V limit.
-#if HW_VERSION_VOLTAGE >= 48
+// Bus voltage divider. BSR Drive v3.8 and later: R6 = 180k / R7 = 10k, ratio
+// (180 + 10) / 10 = 19, same ratio as a stock ODrive v3.6-56V: full scale is
+// 62.7 V, above the 59.9 V overvoltage trip level.
+// BSR Drive v3.7 only (10k / 1k, ratio 11): full scale is 36.3 V, so the bus
+// must stay below 36 V and the overvoltage trip can never act. Build with
+// -DBSR_DRIVE_V37 for that revision.
+#if defined(BSR_DRIVE_V37) || HW_VERSION_VOLTAGE == 24
 #define VBUS_S_DIVIDER_RATIO 11.0f
-#elif HW_VERSION_VOLTAGE == 24
-#define VBUS_S_DIVIDER_RATIO 11.0f
+#elif HW_VERSION_VOLTAGE >= 48
+#define VBUS_S_DIVIDER_RATIO 19.0f
 #else
 #error "unknown board voltage"
 #endif

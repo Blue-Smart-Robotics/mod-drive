@@ -24,6 +24,8 @@ bus voltage.
 
 ## 2. `6ce8d0b9` - Add PWRGD monitoring on M0/M1 via GPIO_7/GPIO_8
 
+**Withdrawn in BSR Drive v3.8, never fit this wire: see the end of this file.**
+
 Added monitoring of the DRV8301 gate driver PWRGD (power-good) signal for
 both motor channels, wired to GPIO_7 (M0) and GPIO_8 (M1) on the BSR v3.7
 board, to detect gate-driver faults that the stock firmware did not watch.
@@ -255,6 +257,30 @@ Differences with the previous layout: USB-C J1 changed to
 the bottom side, USB routing reworked. Nothing else in the design changed.
 `two_ax_PCB.pdf`, `PCB.step` and the `BSR_controller` gerbers still predate
 this revision. See `hardware/README.md`.
+
+### Hardware and firmware - BSR Drive v3.8 (2026-12-27)
+
+Full audit of the v3.7 board (commit `a53723c`) and a corrected design in
+`hardware/bsr-drive-v3.8/` (KiCad 9). No v3.8 board has been built yet; the
+35 bench tests of `6_essais` come before any sale.
+
+Hardware, main points: 3.3 V supervisor threshold (was a 4.63 V part), 100 V
+free-wheel diode (was 40 V on the 56 V rail), bus divider 180k/10k (was
+10k/1k, full scale 36.3 V), packages that match their footprints, new power
+stage and full re-route. The complete list is in the workbook of
+`2_assemblage`, sheet "Changements v3.7 à v3.8".
+
+Firmware, all covered by a build without tup (96 files, link succeeds):
+
+- `VBUS_S_DIVIDER_RATIO` is 19 for boards of 48 V and more. **Build with
+  `-DBSR_DRIVE_V37` for a v3.7 board**, which keeps 11.
+- DRV8301 overcurrent code 16 (0.403 V) instead of 21 (0.730 V).
+- PWRGD monitoring removed. Item 2 above was wrong: it wired pin 12, which is
+  DC_CAL, not PWRGD (pin 4). **Never fit that wire**: with DC_CAL high the
+  measured current reads zero and the current loop drives the motor to full
+  voltage. The USB, UART and CAN property stays, without effect.
+- Default limits of the power stage temperature: 90 and 105 degC instead of
+  100 and 120 degC, set by the bus capacitors and connectors.
 
 ---
 

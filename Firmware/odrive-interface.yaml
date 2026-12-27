@@ -1031,11 +1031,12 @@ interfaces:
           enable_pwrgd_check:
             type: bool
             doc: |
-              BSR v3.7: whether to monitor the DRV8301 PWRGD pin (bodge-wired
-              to GPIO_7 for M0 / GPIO_8 for M1). Defaults to True. Set to
-              False on a board where the PWRGD bodge wire has not been
-              installed yet, or to ignore PWRGD for diagnostics. This does
-              not affect the nFAULT check, which is always active.
+              Whether to monitor the DRV8301 PWRGD pin. Defaults to False
+              and has no effect on BSR boards, which do not wire this pin.
+              Never fit the bodge wire that older versions described: it
+              starts from pin 12, which is DC_CAL and not PWRGD (pin 4), and
+              makes the measured current read zero. The nFAULT check is
+              always active.
               Also reachable over CAN via MSG_SET_PWRGD_CHECK_ENABLE.
 
   ODrive.Oscilloscope:

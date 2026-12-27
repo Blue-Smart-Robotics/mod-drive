@@ -23,6 +23,9 @@ existing was removed or renamed. Concretely:
 
 1. **PWRGD monitoring** — `axis{n}.motor.config.enable_pwrgd_check` (bool).
    Fault the axis if the DRV8301 gate driver's PWRGD line drops while armed.
+   Since BSR Drive v3.8 it defaults to false and has no effect: no BSR board
+   wires this pin. Never fit the bodge wire that older notes described (it
+   starts from DC_CAL, not PWRGD).
    Exposed in the Config Wizard's Motor step, "BSR v3.7" group.
 
 2. **MIT-mode (Cheetah-style direct CAN joint control)** — 12 new config

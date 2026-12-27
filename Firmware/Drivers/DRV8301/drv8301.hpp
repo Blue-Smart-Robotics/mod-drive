@@ -67,9 +67,9 @@ public:
      * loss is missed, leading to unwanted register values.
      * In case of power loss the nFAULT pin can be low for as little as 8ms.
      *
-     * PWRGD is open-drain, active-low: it goes low when the DRV8301's
-     * internal buck regulator (GVDD) is out of tolerance, which can precede
-     * or accompany a GVDD_UV/GVDD_OV fault register bit. On boards where
+     * PWRGD (pin 4) is an open-drain output that goes low when the DRV8301's
+     * step-down converter output (VSENSE) is out of tolerance. It does not
+     * report the gate supply GVDD, which nFAULT covers. On boards where
      * pwrgd_gpio is not wired (default-constructed, falsy), this check is
      * skipped entirely regardless of check_pwrgd, so this is safe to leave
      * enabled unconditionally.

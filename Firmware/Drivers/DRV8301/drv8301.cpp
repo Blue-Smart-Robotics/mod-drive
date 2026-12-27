@@ -41,7 +41,10 @@ bool Drv8301::config(float requested_gain, float* actual_gain) {
     RegisterFile new_config;
 
     new_config.control_register_1 =
-          (21 << 6) // Overcurrent set to approximately 150A at 100degC. This may need tweaking.
+          (16 << 6) // Overcurrent: VDS trip 0.403 V. With two NTMFS6H801N in parallel
+                    // (1.4 mOhm max at 25 degC, about 2.4 mOhm hot) this trips between
+                    // roughly 170 A (hot) and 350 A (cold, typical part). The former
+                    // code 21 (0.730 V) allowed 300 to 630 A.
         | (0b01 << 4) // OCP_MODE: latch shut down
         | (0b0 << 3) // 6x PWM mode
         | (0b0 << 2) // don't reset latched faults
@@ -126,9 +129,8 @@ void Drv8301::do_checks(bool check_pwrgd) {
     }
     // pwrgd_gpio_ is falsy (default-constructed) on boards where PWRGD isn't
     // wired, so operator bool() short-circuits this to a no-op there.
-    // check_pwrgd additionally lets the user disable this specific check at
-    // runtime (e.g. on a board where the PWRGD bodge wire wasn't installed
-    // yet but the GPIO ended up reading low for some other reason).
+    // check_pwrgd additionally lets the user disable this check at runtime.
+    // No BSR board wires this pin: see the note in Board/v3/board.cpp.
     if (check_pwrgd && pwrgd_gpio_ && !pwrgd_gpio_.read()) {
         state_ = kStateUninitialized;
     }

@@ -35,8 +35,12 @@ public:
 class OnboardThermistorCurrentLimiter : public ThermistorCurrentLimiter, public ODriveIntf::OnboardThermistorCurrentLimiterIntf {
 public:
     struct Config_t {
-        float temp_limit_lower = 100;
-        float temp_limit_upper = 120;
+        // BSR Drive v3.8: the thermistor follows the bus capacitors and the
+        // encoder connectors next to the transistors within a few degrees.
+        // Their ratings (105 degC and 85 degC) set these limits, not the
+        // transistors, which withstand 175 degC.
+        float temp_limit_lower = 90;
+        float temp_limit_upper = 105;
         bool enabled = true;
     };
 

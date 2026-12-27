@@ -873,9 +873,10 @@ namespace ODrive_GUI
             TableLayoutPanel TableLayout = (TableLayoutPanel)groupBox.Controls[0];
 
             DropdownSetting(TableLayout, "PWRGD check enabled", $"{axis}.motor.config.enable_pwrgd_check",
-                "BSR v3.7: monitor the DRV8301 PWRGD pin (bodge-wired to GPIO_7/M0 or GPIO_8/M1). " +
-                "Default True. Set False only on a board where the PWRGD bodge wire hasn't been " +
-                "installed, or to ignore PWRGD for diagnostics - nFAULT is checked either way. " +
+                "Monitor the DRV8301 PWRGD pin. No effect on BSR boards, which do not wire this pin " +
+                "(default False from BSR Drive v3.8). Never fit the bodge wire that older versions " +
+                "described: it starts from DC_CAL, not PWRGD, and makes the measured current read " +
+                "zero. nFAULT is checked either way. " +
                 "Also settable over CAN (MSG_SET_PWRGD_CHECK_ENABLE).", Bools);
 
             DropdownSetting(TableLayout, "Enable MIT mode (CAN)", $"{axis}.config.can.enable_mit",
