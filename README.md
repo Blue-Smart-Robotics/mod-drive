@@ -17,7 +17,8 @@ Please refer to the [Developer Guide](https://docs.odriverobotics.com/v/latest/d
 
 
 ### Repository Structure
- * **hardware**: BSR Drive v3.7 board design (Altium) — see its own README
+ * **hardware**: BSR Drive board designs: v3.8 (KiCad, current) and v3.7
+   (Altium, not to be built) — see its own README
  * **Firmware**: ODrive firmware
  * **tools**: Python library & tools
  * **docs**: Documentation

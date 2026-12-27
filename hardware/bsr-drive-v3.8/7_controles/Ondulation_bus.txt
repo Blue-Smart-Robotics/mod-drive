@@ -1,0 +1,4 @@
+10 A eff. par phase : un moteur 6.3 A (m = 0.65), par hybride 1.4 A, par aluminium 0.15 A | deux moteurs, pire cas 6.3 A (m = 0.3 et 0.3), par hybride 1.4 A ; à vitesses égales au plus 1.4 A
+25 A eff. par phase : un moteur 15.8 A (m = 0.65), par hybride 3.5 A, par aluminium 0.38 A | deux moteurs, pire cas 15.8 A (m = 0.3 et 0.3), par hybride 3.4 A ; à vitesses égales au plus 3.4 A
+30 A eff. par phase : un moteur 18.9 A (m = 0.65), par hybride 4.2 A, par aluminium 0.46 A | deux moteurs, pire cas 18.9 A (m = 0.3 et 0.3), par hybride 4.1 A ; à vitesses égales au plus 4.1 A
+40 A eff. par phase : un moteur 25.2 A (m = 0.65), par hybride 5.6 A, par aluminium 0.61 A | deux moteurs, pire cas 25.2 A (m = 0.3 et 0.3), par hybride 5.5 A ; à vitesses égales au plus 5.5 A

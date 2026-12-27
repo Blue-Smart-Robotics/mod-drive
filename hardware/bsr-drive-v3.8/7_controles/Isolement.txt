@@ -1,0 +1,11 @@
+Les 0,100 mm lus sur In1 et In2 sont mesurés depuis une collerette de via qui n'existe pas sur ces couches : du trou au plan il y a 0,25 mm (voir Gerbers_relecture.txt).
+
+B.Cu    distance mini entre potentiels séparés de plus de 30 V : 0.200 mm  ('Net-(C28-Pad1)', 'via', 'VCC', 'via', (120.35, 16.35))
+F.Cu    distance mini entre potentiels séparés de plus de 30 V : 0.200 mm  ('DCBUS', 'piste', 'unconnected-(U4-EN_BUCK-Pad55)', 'pastille U4.55', (121.75, 18.34))
+In1.Cu  distance mini entre potentiels séparés de plus de 30 V : 0.100 mm  ('DCBUS', 'via', 'PGND', 'zone', (138.15, 36.25))
+In2.Cu  distance mini entre potentiels séparés de plus de 30 V : 0.100 mm  ('DCBUS', 'zone', 'PGND', 'via', (70.84, 35.15))
+cuivre nu à moins de 0,50 mm avec plus de 30 V d'écart :
+   ('F', 'U4', 'U4') mini 0.20 mm 13 paires (0.2, 'U4.13', 'U4.14', 60)
+   ('F', 'U6', 'U6') mini 0.20 mm 4 paires (0.2, 'U6.6', 'U6.9', 60)
+   ('F', 'U5', 'U5') mini 0.20 mm 10 paires (0.2, 'U5.13', 'U5.14', 60)
+   ('B', 'C32', 'C33') mini 0.41 mm 1 paires (0.41, 'C32.2', 'C33.1', 60)

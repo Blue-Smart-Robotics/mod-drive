@@ -1,0 +1,10 @@
+== v3.7
+  M0 phase B  40 A : 19.79 mV lus pour 20,00 attendus : erreur de gain -1.1 %  (prises NT8 (109.50 ; 30.49), NT2 (109.50 ; 26.49))
+  M0 phase C  40 A : 19.82 mV lus pour 20,00 attendus : erreur de gain -0.9 %  (prises NT9 (92.50 ; 30.49), NT3 (92.50 ; 26.49))
+  M1 phase B  40 A : 19.36 mV lus pour 20,00 attendus : erreur de gain -3.2 %  (prises NT10 (31.00 ; 30.49), NT4 (30.38 ; 26.59))
+  M1 phase C  40 A : 19.70 mV lus pour 20,00 attendus : erreur de gain -1.5 %  (prises NT11 (14.00 ; 30.49), NT5 (13.70 ; 25.09))
+== v3.8
+  M0 phase B  40 A : 20.09 mV lus pour 20,00 attendus : erreur de gain +0.4 %  (prises NT8 (108.60 ; 30.50), NT2 (108.00 ; 26.55))
+  M0 phase C  40 A : 20.09 mV lus pour 20,00 attendus : erreur de gain +0.4 %  (prises NT9 (91.60 ; 30.50), NT3 (91.00 ; 26.55))
+  M1 phase B  40 A : 20.00 mV lus pour 20,00 attendus : erreur de gain -0.0 %  (prises NT10 (30.10 ; 30.50), NT4 (29.50 ; 26.55))
+  M1 phase C  40 A : 20.10 mV lus pour 20,00 attendus : erreur de gain +0.5 %  (prises NT11 (13.10 ; 30.50), NT5 (12.50 ; 26.55))

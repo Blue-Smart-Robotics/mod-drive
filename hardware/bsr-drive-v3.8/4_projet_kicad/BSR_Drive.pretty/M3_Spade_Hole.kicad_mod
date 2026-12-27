@@ -1,0 +1,65 @@
+(footprint "M3_Spade_Hole"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 5.161686 -2.6618 0)
+		(layer "F.SilkS")
+		(uuid "c97e3449-b256-4d92-a3bd-de136d0c25c6")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "M3_Spade_Hole"
+		(at -3.5941 6.32079 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "990b22f5-0cfe-4fd2-9811-4cd45c366d16")
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.254)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "691181f8-73af-4445-b4f6-eca693e3dbda")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d584e8d0-ac3e-4249-83ee-7e93ca060dfd")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0.00002 -0.00005)
+		(size 7.5 7.5)
+		(drill 3.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "a314bf43-0537-4c77-9bae-c0669fcd0009")
+	)
+	(embedded_fonts no)
+)

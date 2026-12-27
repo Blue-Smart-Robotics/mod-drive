@@ -3,6 +3,17 @@
 Conception électronique de la carte contrôleur moteur BSR Drive, réunie ici avec
 le firmware et les GUI du même dépôt.
 
+| Version | Dossier | Statut |
+|---|---|---|
+| **v3.8** | `bsr-drive-v3.8/` | version courante, projet KiCad 9, dossier de fabrication complet ; aucune carte encore fabriquée (décembre 2026) |
+| v3.7 | `bsr-drive-v3.7/` | **à ne pas fabriquer** : superviseur, diode, mesure du bus et boîtiers faux, voir le README de la v3.8 |
+
+## `bsr-drive-v3.8/`
+
+Version issue de l'audit complet de la v3.7. Le `README.md` du dossier donne les
+corrections, les valeurs nominales, la marche à suivre pour commander et les limites
+d'emploi. Le micrologiciel adapté est dans `Firmware/`, sur la même branche.
+
 ## `bsr-drive-v3.7/`
 
 Projet Altium `two_ax_PCB`, contrôleur deux axes dérivé de l'ODrive v3.
@@ -69,9 +80,14 @@ réclamerait.
 ## Correspondance avec le firmware
 
 Les écarts entre cette carte et la référence ODrive v3.6-56V amont sont décrits
-dans `BSR_CHANGELOG.md`, à la racine du dépôt — notamment le pont diviseur de
-mesure VBUS en 10k/1k (et non 18k/1k) et la surveillance du signal PWRGD des
-DRV8301 sur GPIO_7 et GPIO_8.
+dans `BSR_CHANGELOG.md`, à la racine du dépôt. Depuis la v3.8, le pont diviseur de
+mesure VBUS a le rapport 19 de l'ODrive 56 V (180k/10k), et la surveillance du
+signal PWRGD des DRV8301 est retirée. Une carte v3.7 (pont 10k/1k, rapport 11)
+demande l'option de compilation `-DBSR_DRIVE_V37`.
+
+**Danger :** ne jamais relier la broche 12 d'un DRV8301 à GPIO_7 ou GPIO_8, comme le
+décrivaient les anciennes versions. Cette broche est DC_CAL, pas PWRGD (broche 4) : le
+courant mesuré tomberait à zéro et le moteur recevrait la pleine tension.
 
 ## `ODriveHardware/`
 

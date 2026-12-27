@@ -1,0 +1,12 @@
+Les 9 écarts sont voulus : U2.2/3/16/17 passent par une résistance série, U4.5/U5.5 (nOCTW) ont un rappel, U5.53/54 (abaisseur inutilisé) et U8.4 (non connectée) sont sans effet.
+
+  ÉCART U2.2 : attendu '/M0_nCS', trouvé 'Net-(U2A-PC13)'
+  ÉCART U2.3 : attendu '/M1_nCS', trouvé 'Net-(U2A-PC14-OSC32_IN(PC14))'
+  ÉCART U2.16 : attendu '/GPIO_3_FLT|/GPIO_3', trouvé 'Net-(U2A-PA2)'
+  ÉCART U2.17 : attendu '/GPIO_4_FLT|/GPIO_4', trouvé 'Net-(U2A-PA3)'
+  ÉCART U4.5 : attendu 'unconnected.*', trouvé '/Motor 0/nOCTW'
+  ÉCART U5.5 : attendu 'unconnected.*', trouvé '/Motor 1/nOCTW'
+  ÉCART U5.53 : attendu 'DCBUS', trouvé 'unconnected-(U5-PVDD2-Pad53)'
+  ÉCART U5.54 : attendu 'DCBUS', trouvé 'unconnected-(U5-PVDD2-Pad54)'
+  ÉCART U8.4 : attendu 'unconnected.*', trouvé 'AVCC'
+v38 : 209 broches contrôlées, 9 écart(s)

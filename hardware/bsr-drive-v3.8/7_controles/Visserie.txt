@@ -1,0 +1,11 @@
+Rayon d'une tête M3 : 2,75 à 2,85 mm. NT1 est du cuivre verni qui relie GND et PGND : un contact serait sans effet.
+
+11 trous de fixation non métallisés
+  H3    NT1   dessus   2.74 mm (pastille) SOUS LA TÊTE
+  H3    NT1   dessous  2.74 mm (pastille) SOUS LA TÊTE
+  H9    L2    dessous  2.95 mm (pastille) gêne un écrou six pans
+  H6    R68   dessus   2.99 mm (pastille) gêne un écrou six pans
+  H9    FID3  dessus   3.17 mm (pastille) gêne un écrou six pans
+  H9    FID4  dessous  3.17 mm (pastille) gêne un écrou six pans
+  H2    C21   dessous  3.20 mm (pastille) 
+  H8    R74   dessus   3.49 mm (pastille) 
