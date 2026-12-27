@@ -1,0 +1,9 @@
+pertes par demi-pont :  {('800NL', 10): 1.08, ('800NL', 20): 2.18, ('800NL', 30): 3.62, ('800NL', 40): 5.4, ('801N', 10): 1.03, ('801N', 20): 2.26, ('801N', 30): 3.94, ('801N', 40): 6.06}
+air calme M0 15 A eff. v3.7 : pertes  8.0 W ; puce 124 °C, CTN 106 °C (écart 18), DRV8301 127 °C, condensateurs 115 °C
+air calme M0 15 A eff. v3.8.1 : pertes  7.1 W ; puce 113 °C, CTN 107 °C (écart 6), DRV8301 108 °C, condensateurs 108 °C
+air calme M0 20 A eff. v3.7 : pertes  9.9 W ; puce 150 °C, CTN 127 °C (écart 23), DRV8301 145 °C, condensateurs 139 °C
+air calme M0 20 A eff. v3.8.1 : pertes  9.3 W ; puce 141 °C, CTN 132 °C (écart 9), DRV8301 128 °C, condensateurs 134 °C
+ventilé   M0 30 A eff. v3.7 : pertes 14.8 W ; puce 110 °C, CTN 87 °C (écart 23), DRV8301 91 °C, condensateurs 91 °C
+ventilé   M0 30 A eff. v3.8.1 : pertes 14.9 W ; puce 108 °C, CTN 94 °C (écart 13), DRV8301 81 °C, condensateurs 96 °C
+ventilé   M0 40 A eff. v3.7 : pertes 20.8 W ; puce 147 °C, CTN 115 °C (écart 32), DRV8301 107 °C, condensateurs 120 °C
+ventilé   M0 40 A eff. v3.8.1 : pertes 21.9 W ; puce 149 °C, CTN 128 °C (écart 21), DRV8301 101 °C, condensateurs 131 °C

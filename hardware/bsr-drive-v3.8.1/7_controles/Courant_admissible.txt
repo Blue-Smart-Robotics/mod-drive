@@ -1,0 +1,29 @@
+Limites des composants seules :
+
+air calme (11 W/m²K)                 M0     ambiante 25 °C : 10.5 A eff. par phase ; limité par J8 B6B-PH-K-S(LF)(SN) (85.0 °C) ; CTN lue 89 °C
+air calme (11 W/m²K)                 M0     ambiante 40 °C :  4.0 A eff. par phase ; limité par J8 B6B-PH-K-S(LF)(SN) (85.0 °C) ; CTN lue 83 °C
+air calme (11 W/m²K)                 M1     ambiante 25 °C :  9.0 A eff. par phase ; limité par SW1 A6H-2101 (70.0 °C) ; CTN lue 70 °C
+air calme (11 W/m²K)                 M1     ambiante 40 °C :  2.0 A eff. par phase ; limité par SW1 A6H-2101 (70.0 °C) ; CTN lue 68 °C
+air calme (11 W/m²K)                 M0+M1  ambiante 25 °C :  5.5 A eff. par phase ; limité par SW1 A6H-2101 (70.0 °C) ; CTN lue 82 °C
+air calme (11 W/m²K)                 M0+M1  ambiante 40 °C : moins de 2 A eff. ; limité par SW1 A6H-2101 (70.0 °C)
+ventilé (40 W/m²K, environ 3 m/s)    M0     ambiante 25 °C : 35.0 A eff. par phase ; limité par C12 EEE-FN1J101P (105.0 °C) ; CTN lue 111 °C
+ventilé (40 W/m²K, environ 3 m/s)    M0     ambiante 40 °C : 30.0 A eff. par phase ; limité par C12 EEE-FN1J101P (105.0 °C) ; CTN lue 110 °C
+ventilé (40 W/m²K, environ 3 m/s)    M1     ambiante 25 °C : 36.5 A eff. par phase ; limité par SW1 A6H-2101 (70.0 °C) ; CTN lue 94 °C
+ventilé (40 W/m²K, environ 3 m/s)    M1     ambiante 40 °C : 26.5 A eff. par phase ; limité par SW1 A6H-2101 (70.0 °C) ; CTN lue 85 °C
+ventilé (40 W/m²K, environ 3 m/s)    M0+M1  ambiante 25 °C : 32.5 A eff. par phase ; limité par C12 EEE-FN1J101P (105.0 °C) ; CTN lue 108 °C
+ventilé (40 W/m²K, environ 3 m/s)    M0+M1  ambiante 40 °C : 24.5 A eff. par phase ; limité par SW1 A6H-2101 (70.0 °C) ; CTN lue 98 °C
+
+Avec la limite du micrologiciel (réduction dès 90 °C lus par la thermistance) :
+
+air calme (11 W/m²K)                 M0     ambiante 25 °C : 10.5 A eff. par phase ; limité par J8 B6B-PH-K-S(LF)(SN) (85.0 °C) ; CTN lue 89 °C
+air calme (11 W/m²K)                 M0     ambiante 40 °C :  4.0 A eff. par phase ; limité par J8 B6B-PH-K-S(LF)(SN) (85.0 °C) ; CTN lue 83 °C
+air calme (11 W/m²K)                 M1     ambiante 25 °C :  9.0 A eff. par phase ; limité par SW1 A6H-2101 (70.0 °C) ; CTN lue 70 °C
+air calme (11 W/m²K)                 M1     ambiante 40 °C :  2.0 A eff. par phase ; limité par SW1 A6H-2101 (70.0 °C) ; CTN lue 68 °C
+air calme (11 W/m²K)                 M0+M1  ambiante 25 °C :  5.5 A eff. par phase ; limité par SW1 A6H-2101 (70.0 °C) ; CTN lue 82 °C
+air calme (11 W/m²K)                 M0+M1  ambiante 40 °C : moins de 2 A eff. ; limité par SW1 A6H-2101 (70.0 °C)
+ventilé (40 W/m²K, environ 3 m/s)    M0     ambiante 25 °C : 28.0 A eff. par phase ; limité par R12 NCU15XH103F6SRC (90.0 °C) ; CTN lue 89 °C
+ventilé (40 W/m²K, environ 3 m/s)    M0     ambiante 40 °C : 22.5 A eff. par phase ; limité par R12 NCU15XH103F6SRC (90.0 °C) ; CTN lue 89 °C
+ventilé (40 W/m²K, environ 3 m/s)    M1     ambiante 25 °C : 34.5 A eff. par phase ; limité par R31 NCU15XH103F6SRC (90.0 °C) ; CTN lue 89 °C
+ventilé (40 W/m²K, environ 3 m/s)    M1     ambiante 40 °C : 26.5 A eff. par phase ; limité par SW1 A6H-2101 (70.0 °C) ; CTN lue 85 °C
+ventilé (40 W/m²K, environ 3 m/s)    M0+M1  ambiante 25 °C : 26.5 A eff. par phase ; limité par R12 NCU15XH103F6SRC (90.0 °C) ; CTN lue 89 °C
+ventilé (40 W/m²K, environ 3 m/s)    M0+M1  ambiante 40 °C : 21.5 A eff. par phase ; limité par R12 NCU15XH103F6SRC (90.0 °C) ; CTN lue 90 °C

@@ -5,10 +5,11 @@ le firmware et les GUI du même dépôt.
 
 | Version | Dossier | Statut |
 |---|---|---|
-| **v3.8** | `bsr-drive-v3.8/` | version courante, projet KiCad 9, dossier de fabrication complet ; aucune carte encore fabriquée (décembre 2026) |
-| v3.7 | `bsr-drive-v3.7/` | **à ne pas fabriquer** : superviseur, diode, mesure du bus et boîtiers faux, voir le README de la v3.8 |
+| **v3.8.1** | `bsr-drive-v3.8.1/` | version courante, projet KiCad 9, dossier de fabrication complet ; aucune carte encore fabriquée (décembre 2026) |
+| v3.8 | commit d527d1d | **à ne pas fabriquer telle quelle** : temps mort trop court, voir le README de la v3.8.1 |
+| v3.7 | `bsr-drive-v3.7/` | **à ne pas fabriquer** : superviseur, diode, mesure du bus et boîtiers faux, voir le README de la v3.8.1 |
 
-## `bsr-drive-v3.8/`
+## `bsr-drive-v3.8.1/`
 
 Version issue de l'audit complet de la v3.7. Le `README.md` du dossier donne les
 corrections, les valeurs nominales, la marche à suivre pour commander et les limites

@@ -1,0 +1,12 @@
+Un moteur à 40 A efficaces par phase, 44 A continus tirés de J9.
+
+=== v37
+  M0 DCBUS chute max   63.1 mV ; pertes  2.56 W ; densité par couche (A/mm) [3.4, 0.5, 3.9, 2.5] ; via le plus chargé 1.9 A à (119.6, 35.89) (trou 0.4), puis 1.9 (120.0, 27.89), 1.5 (102.0, 35.39)
+  M0 PGND  chute max   69.5 mV ; pertes  2.85 W ; densité par couche (A/mm) [4.0, 5.7, 1.1, 5.6] ; via le plus chargé 3.4 A à (97.0, 24.79) (trou 0.35), puis 2.6 (88.5, 27.19), 2.4 (88.6, 24.79)
+  M1 DCBUS chute max   22.4 mV ; pertes  0.76 W ; densité par couche (A/mm) [2.4, 0.6, 3.0, 2.5] ; via le plus chargé 1.8 A à (42.4, 28.59) (trou 0.35), puis 1.6 (23.9, 35.29), 1.3 (23.4, 36.09)
+  M1 PGND  chute max   23.2 mV ; pertes  0.66 W ; densité par couche (A/mm) [4.0, 3.4, 0.6, 4.4] ; via le plus chargé 2.1 A à (46.4, 31.99) (trou 0.3), puis 1.8 (45.4, 31.99), 1.6 (45.9, 31.99)
+=== v38
+  M0 DCBUS chute max   67.0 mV ; pertes  2.75 W ; densité par couche (A/mm) [1.5, 0.0, 3.9, 3.8] ; via le plus chargé 1.0 A à (26.7, 30.7) (trou 0.3), puis 1.0 (87.9, 30.7), 0.9 (102.05, 30.7)
+  M0 PGND  chute max   63.5 mV ; pertes  2.62 W ; densité par couche (A/mm) [3.7, 4.2, 1.2, 5.4] ; via le plus chargé 2.6 A à (76.4, 28.3) (trou 0.3), puis 2.5 (76.4, 26.4), 2.1 (78.6, 26.4)
+  M1 DCBUS chute max   22.7 mV ; pertes  0.80 W ; densité par couche (A/mm) [1.4, 0.0, 3.6, 3.5] ; via le plus chargé 0.8 A à (23.55, 30.7) (trou 0.3), puis 0.8 (23.55, 38.35), 0.8 (23.55, 31.75)
+  M1 PGND  chute max   17.6 mV ; pertes  0.57 W ; densité par couche (A/mm) [2.3, 3.3, 0.9, 5.8] ; via le plus chargé 1.1 A à (46.88, 30.2) (trou 0.3), puis 1.0 (46.26, 36.95), 1.0 (46.88, 32.06)

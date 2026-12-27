@@ -1,2 +1,0 @@
-contour v3.7 [78.251, 80.004, 218.751, 130.004] v3.8 [78.251, 80.004, 218.751, 130.004]
-34 éléments mécaniques comparés (trous, connecteurs, bornes, interrupteur, voyant) ; déplacés : [('SW1', 0.54, 'F.Cu', 'F.Cu', 4, 4)]

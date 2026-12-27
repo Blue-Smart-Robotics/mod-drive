@@ -1,0 +1,20 @@
+pic du bus (V) au branchement d'une batterie de 56.0 V ; colonnes : inductance des câbles / résistance totale
+                                                           0.3µ/25m 0.7µ/25m 1.0µ/22m 1.0µ/40m 1.5µ/25m 2.0µ/20m 2.0µ/50m
+v3.7 : 8 aluminium 100 µF 80 V 0,32 Ω                         56.0     56.0     57.9     56.0     60.1     65.1     56.3   pic 788 A
+8 hybrides 100 µF 12 mΩ                                       58.7     67.2     73.7     61.4     75.3     81.9     64.1   pic 1360 A
+v3.8.1 : 4 hybrides + 4 aluminium 0,20 Ω                        56.0     61.3     67.4     57.4     69.5     75.4     60.4   pic 1212 A
+v3.8.1 : 4 hybrides + 4 aluminium 0,30 Ω                        56.0     60.7     66.4     56.1     68.2     73.9     59.1   pic 1191 A
+v3.8.1 : 4 hybrides + 4 aluminium 0,45 Ω                        56.0     61.6     66.9     56.0     68.0     73.2     58.0   pic 1176 A
+3 hybrides + 5 aluminium                                      56.0     58.6     64.0     56.0     65.9     71.6     58.0   pic 1128 A
+2 hybrides + 6 aluminium                                      56.0     56.4     61.5     56.0     63.7     69.5     57.2   pic 1050 A
+4 hybrides 47 µF + 4 aluminium 220 µF 0,2 Ω                   56.0     56.0     56.9     56.0     59.0     64.5     56.0   pic 1047 A
+pic du bus (V) au branchement d'une batterie de 50.4 V ; colonnes : inductance des câbles / résistance totale
+                                                           0.3µ/25m 0.7µ/25m 1.0µ/22m 1.0µ/40m 1.5µ/25m 2.0µ/20m 2.0µ/50m
+v3.7 : 8 aluminium 100 µF 80 V 0,32 Ω                         50.4     50.4     52.1     50.4     54.1     58.6     50.6   pic 709 A
+8 hybrides 100 µF 12 mΩ                                       52.8     60.5     66.7     55.2     68.4     74.7     57.7   pic 1224 A
+v3.8.1 : 4 hybrides + 4 aluminium 0,20 Ω                        50.4     55.2     60.7     51.7     62.6     68.8     54.3   pic 1091 A
+v3.8.1 : 4 hybrides + 4 aluminium 0,30 Ω                        50.4     54.6     59.8     50.5     61.4     67.3     53.1   pic 1072 A
+v3.8.1 : 4 hybrides + 4 aluminium 0,45 Ω                        50.4     55.4     60.2     50.4     61.2     66.6     52.2   pic 1058 A
+3 hybrides + 5 aluminium                                      50.4     52.7     57.6     50.4     59.3     65.0     52.2   pic 1016 A
+2 hybrides + 6 aluminium                                      50.4     50.7     55.3     50.4     57.3     62.7     51.5   pic 945 A
+4 hybrides 47 µF + 4 aluminium 220 µF 0,2 Ω                   50.4     50.4     51.2     50.4     53.1     58.1     50.4   pic 942 A

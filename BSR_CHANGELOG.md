@@ -261,7 +261,7 @@ this revision. See `hardware/README.md`.
 ### Hardware and firmware - BSR Drive v3.8 (2026-12-27)
 
 Full audit of the v3.7 board (commit `a53723c`) and a corrected design in
-`hardware/bsr-drive-v3.8/` (KiCad 9). No v3.8 board has been built yet; the
+`hardware/bsr-drive-v3.8/` (KiCad 9, commit `d527d1d`). No v3.8 board has been built yet; the
 35 bench tests of `6_essais` come before any sale.
 
 Hardware, main points: 3.3 V supervisor threshold (was a 4.63 V part), 100 V
@@ -281,6 +281,26 @@ Firmware, all covered by a build without tup (96 files, link succeeds):
   voltage. The USB, UART and CAN property stays, without effect.
 - Default limits of the power stage temperature: 90 and 105 degC instead of
   100 and 120 degC, set by the bus capacitors and connectors.
+
+### Hardware - BSR Drive v3.8.1 (2026-12-28)
+
+Replaces v3.8 (commit `d527d1d`), which must not be built as it is. The folder
+is now `hardware/bsr-drive-v3.8.1/`.
+
+v3.8 kept a weakness of v3.7: the DRV8301 dead time (33k on DTC, about 150 ns)
+is too short to empty the gates of two paralleled MOSFETs through 10 ohm. If
+the DRV8301 and firmware dead times do not add up, both switches of a half
+bridge conduct at every commutation (simulated 1.1 mJ per cycle at 35 A,
+instead of 0.1 mJ). To be checked against the TI data sheet and on the bench.
+
+- 12 Schottky diodes (D6 to D17, PMEG3005EL) across the gate resistors, for a
+  fast turn-off; gate resistors are now 15 ohm, 0402.
+- R21 and R39 are 47k: about 190 ns.
+- J2 and J3 holes are 1.0 mm instead of 0.9 mm.
+- Nothing else changed: see `7_controles/Differences_avec_v3.8.txt`.
+
+A v3.8 board can be fixed in firmware alone: set `TIM_1_8_DEADTIME_CLOCKS` to
+70 in `Firmware/Board/v3/Inc/main.h`. The firmware of this branch is unchanged.
 
 ---
 
