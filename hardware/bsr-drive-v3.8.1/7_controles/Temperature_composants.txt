@@ -37,7 +37,7 @@
      C40   CL32Y106KCV6PNE           98 °C pour 125 °C : marge +27 °C 
      R66   CRCW12062R20FKEAHP        98 °C pour 125 °C : marge +27 °C 
      R17   RC0402FR-0715RL           97 °C pour 125 °C : marge +28 °C 
-     D6    PMEG3005EL,315            97 °C pour 125 °C : marge +28 °C 
+     D6    PMEG2010BELD,315          97 °C pour 125 °C : marge +28 °C 
 == ventilé, 2 moteurs, 20 A eff., ambiante 25 °C, pertes 18.1 W ; hors limite : 0 composants
      SW1   A6H-2101                  49 °C pour 70 °C : marge +21 °C à confirmer
      LED1  LTST-C190KGKT             61 °C pour 85 °C : marge +24 °C 

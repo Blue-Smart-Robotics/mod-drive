@@ -291,10 +291,14 @@ v3.8 kept a weakness of v3.7: the DRV8301 dead time (33k on DTC, about 150 ns)
 is too short to empty the gates of two paralleled MOSFETs through 10 ohm. If
 the DRV8301 and firmware dead times do not add up, both switches of a half
 bridge conduct at every commutation (simulated 1.1 mJ per cycle at 35 A,
-instead of 0.1 mJ). To be checked against the TI data sheet and on the bench.
+instead of 0.1 mJ). TI data sheets disagree on this point: the DRV8301 one says
+the two dead times add up in 6-PWM mode (0.34 mJ per cycle), the DRV8301-Q1,
+DRV8302 and DRV8303 ones say they do not. To be measured on the bench.
 
-- 12 Schottky diodes (D6 to D17, PMEG3005EL) across the gate resistors, for a
-  fast turn-off; gate resistors are now 15 ohm, 0402.
+- 12 Schottky diodes (D6 to D17, PMEG2010BELD) across the gate resistors, for a
+  fast turn-off; gate resistors are now 15 ohm, 0402. The first commit of v3.8.1
+  listed PMEG3005EL: rated 1 A for repetitive peaks, while each turn-off draws a
+  simulated 2 A. PMEG2010BELD is rated 3 A and fits the same pads.
 - R21 and R39 are 47k: about 190 ns.
 - J2 and J3 holes are 1.0 mm instead of 0.9 mm.
 - Nothing else changed: see `7_controles/Differences_avec_v3.8.txt`.

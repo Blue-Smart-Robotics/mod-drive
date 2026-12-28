@@ -37,7 +37,7 @@ Tous les contrôles ci-dessous portent sur les fichiers de ce dossier. La v3.7 e
 |---|---|---|---|---|
 | Isolement 56 V | Distances entre groupes de potentiel, IPC-2221 | 0,20 mm, conforme | 0,20 mm sous vernis pour 0,13 demandé, conforme | `Isolement.txt` |
 | Boucles de commutation | Éléments partiels sur le cuivre réel, validé à 1,5 % près | 2,1 à 4,8 nH | 0,8 à 2,6 nH | `Boucles.txt` |
-| Temps mort et commutation | ngspice, 56 V, 35 à 100 A | conduction simultanée : 2 500 µJ par cycle à 35 A si les deux temps morts ne s'ajoutent pas (v3.8 : 1 115 µJ) | 99 à 102 µJ à 35 A ; 70 V au plus à 60 A, 75 V à 100 A (transistor de 80 V) | `Commutation.txt` |
+| Temps mort et commutation | ngspice, 56 V, 35 à 100 A | conduction simultanée : 2 500 µJ par cycle à 35 A si les deux temps morts ne s'ajoutent pas (v3.8 : 1 115 µJ) | 97 à 100 µJ à 35 A ; 71 V au plus à 60 A, 76 V à 100 A (transistor de 80 V) | `Commutation.txt` |
 | Chute de tension | Réseau résistif 4 couches, 44 A | 63 + 70 mV sur M0, via à 3,4 A | 67 + 64 mV, via à 2,6 A | `Chute_de_tension.txt` |
 | Mesure de courant | Réseau résistif autour des shunts | −0,9 à −3,2 % | 0,0 à +0,5 % | `Mesure_de_courant.txt` |
 | Ondulation du bus | Modulation vectorielle, partage entre condensateurs | 15,8 A à 25 A par phase, 4 A admissibles | 3,5 A par hybride pour 4,6 admissibles | `Ondulation_bus.txt` |
@@ -63,6 +63,8 @@ Le correctif, inchangé depuis la v3.8, s'applique sans conflit sur le commit a5
 
 À mesurer sur les prototypes (dossier 6) : temps mort réel, surtensions réelles, températures, bruit de la mesure de courant, stabilité des boucles, tenue aux courts-circuits, émissions et immunité électromagnétiques, vibrations, endurance.
 
-À confirmer sur les fiches ou par les fournisseurs : loi du temps mort du DRV8301 et addition éventuelle avec celui du micrologiciel, PMEG3005EL (caractéristiques citées de mémoire), référence et contacts de J9, cotes et résistance interne des condensateurs EEE-FN1J101P, plans des borniers Phoenix 1704936 et 1868076, terre d'accueil de L1, plage de température de SW1, de J1 et de B6, écart mini et anneau mini en cuivre de 70 µm chez le fabricant choisi, disponibilité des références.
+Temps mort réel : les fiches de TI se contredisent. Celle du DRV8301 dit qu'en mode 6 PWM, celui du micrologiciel, il s'ajoute à celui du processeur ; celles du DRV8301-Q1, du DRV8302 et du DRV8303 disent le contraire. La simulation couvre les deux cas ; l'essai 20 tranche.
+
+À confirmer sur les fiches ou par les fournisseurs : référence et contacts de J9, cotes et résistance interne des condensateurs EEE-FN1J101P, plans des borniers Phoenix 1704936 et 1868076, terre d'accueil de L1, plage de température de SW1, de J1 et de B6, écart mini et anneau mini en cuivre de 70 µm chez le fabricant choisi, disponibilité des références.
 
 Contrôle non lancé : l'outil de vérification JLCPCB de BoardRepo, qui demande d'y déposer la carte. Les limites qu'il publie ont été appliquées ici. Non faits non plus : simulation électromagnétique complète, calcul de fiabilité prévisionnelle, relecture entière du micrologiciel.

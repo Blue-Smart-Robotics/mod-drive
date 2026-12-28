@@ -10,14 +10,16 @@ Commande deux moteurs, 12 à 56 V continus, 140,5 x 50 mm, 4 couches, cuivre 70 
 
 ## Pourquoi une v3.8.1
 
-La v3.8 gardait un défaut hérité de la v3.7 : le temps mort de 150 ns du DRV8301 est trop court pour vider les grilles de deux transistors en parallèle à travers leur résistance. Si le temps mort du micrologiciel ne s'y ajoute pas (point à relire sur la fiche de TI), les deux transistors d'un demi-pont conduisent ensemble à chaque commutation.
+La v3.8 gardait un défaut hérité de la v3.7 : le temps mort de 150 ns du DRV8301 est trop court pour vider les grilles de deux transistors en parallèle à travers leur résistance. Si celui du micrologiciel ne s'y ajoute pas, les deux transistors d'un demi-pont conduisent ensemble à chaque commutation. Les fiches de TI se contredisent sur cette addition : celle du DRV8301 l'annonce en mode 6 PWM, celles du DRV8301-Q1, du DRV8302 et du DRV8303 l'excluent.
 
 | | v3.8 | v3.8.1 |
 |---|---|---|
-| Énergie perdue par cycle à 35 A (simulation sévère) | 1 115 µJ à 150 ns | 99 µJ à 190 ns |
+| Énergie perdue par cycle à 35 A (simulation sévère) | 1 115 µJ ; 344 µJ si les deux temps morts s'ajoutent | 97 µJ dans les deux cas |
 | Résistance de grille | 10 Ω | 15 Ω, avec une diode d'ouverture rapide en parallèle (D6 à D17) |
 | Temps mort du DRV8301 (R21, R39) | 33 kΩ, 150 ns | 47 kΩ, 190 ns |
 | Trous de J2 et J3 | 0,90 mm | 1,00 mm, pour des broches carrées de 0,64 mm |
+
+**D6 à D17 : PMEG2010BELD, pas PMEG3005EL.** Chaque ouverture y fait passer une pointe de 2 A (simulation). La PMEG3005EL, retenue d'abord, n'est garantie que pour 1 A en répétitif ; la PMEG2010BELD l'est pour 3 A, sur les mêmes pastilles.
 
 Le reste des Gerbers est identique (`7_controles/Differences_avec_v3.8.txt`). Une v3.8 déjà commandée se rattrape par le micrologiciel seul : `TIM_1_8_DEADTIME_CLOCKS` de 20 à 70 dans `Firmware/Board/v3/Inc/main.h`.
 
