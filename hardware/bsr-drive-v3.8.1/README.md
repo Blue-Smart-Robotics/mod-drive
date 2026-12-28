@@ -44,7 +44,7 @@ La v3.8 corrige ces points et refait l'étage de puissance, les masses et tout l
 | `1_fabrication` | Gerbers et perçages (zip à téléverser), netlist IPC-D-356 pour le test électrique, notes en anglais pour le fabricant |
 | `2_assemblage` | Classeur de nomenclature, fichier d'achat CSV, fichier de placement CSV, plan de montage |
 | `3_schema` | Schéma en PDF, circuit nu en STEP |
-| `4_projet_kicad` | Projet KiCad 9 complet, avec ses bibliothèques et ses modèles 3D. Contrôlé aussi avec KiCad 10 |
+| `4_projet_kicad` | Projet KiCad 9 complet, avec ses bibliothèques et ses modèles 3D (sauf J9, disponible seulement au format SolidWorks). Contrôlé aussi avec KiCad 10 |
 | `6_essais` | Procédure d'essai des premiers exemplaires, 36 essais à cocher |
 | `7_controles` | Rapports des contrôles faits sur ces fichiers |
 
