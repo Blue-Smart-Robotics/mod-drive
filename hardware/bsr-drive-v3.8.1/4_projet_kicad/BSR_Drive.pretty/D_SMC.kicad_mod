@@ -223,7 +223,7 @@
 		(uuid "10eff4a6-3f61-4cac-8cbb-97b190680ef8")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMC.step"
+	(model "${KIPRJMOD}/BSR_Drive.3dshapes/D_SMC.step"
 		(offset
 			(xyz 0 0 0)
 		)

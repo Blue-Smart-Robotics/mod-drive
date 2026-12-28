@@ -299,7 +299,7 @@
 		(uuid "f472256a-330f-4a7f-87cd-4bcc2338f3c1")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_DIP_SPSTx02_Slide_Omron_A6H-2101_W6.15mm_P1.27mm.step"
+	(model "${KIPRJMOD}/BSR_Drive.3dshapes/SW_DIP_SPSTx02_Slide_Omron_A6H-2101_W6.15mm_P1.27mm.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -404,7 +404,7 @@
 		(uuid "7ada708a-d67e-40bb-ba0c-759c66f3de04")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x20_P2.54mm_Vertical.step"
+	(model "${KIPRJMOD}/BSR_Drive.3dshapes/PinHeader_1x20_P2.54mm_Vertical.step"
 		(offset
 			(xyz 0 0 0)
 		)

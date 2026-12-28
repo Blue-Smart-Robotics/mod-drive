@@ -1793,7 +1793,7 @@
 		(uuid "ab6ec633-2a35-4bac-9d68-cfe85f75520c")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Package_QFP.3dshapes/LQFP-64_10x10mm_P0.5mm.step"
+	(model "${KIPRJMOD}/BSR_Drive.3dshapes/LQFP-64_10x10mm_P0.5mm.step"
 		(offset
 			(xyz 0 0 0)
 		)
