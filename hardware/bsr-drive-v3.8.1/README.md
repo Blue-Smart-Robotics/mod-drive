@@ -22,7 +22,7 @@ La v3.8 gardait un défaut hérité de la v3.7 : le temps mort de 150 ns du DRV8
 
 **D6 à D17 : PMEG2010BELD, pas PMEG3005EL.** Chaque ouverture y fait passer une pointe de 2 A (simulation). La PMEG3005EL, retenue d'abord, n'est garantie que pour 1 A en répétitif ; la PMEG2010BELD l'est pour 3 A, sur les mêmes pastilles.
 
-Le reste des Gerbers est identique (`7_controles/Differences_avec_v3.8.txt`). Une v3.8 déjà commandée se rattrape par le micrologiciel seul : `TIM_1_8_DEADTIME_CLOCKS` de 20 à 70 dans `Firmware/Board/v3/Inc/main.h`.
+À part un passage de masse de 0,19 mm supprimé au dos, le reste des Gerbers est identique (`7_controles/Differences_avec_v3.8.txt`). Une v3.8 déjà commandée se rattrape par le micrologiciel seul : `TIM_1_8_DEADTIME_CLOCKS` de 20 à 70 dans `Firmware/Board/v3/Inc/main.h`.
 
 ## Ce que la v3.8 corrigeait déjà
 
