@@ -5,7 +5,7 @@ This file tracks every commit made on top of upstream ODrive firmware
 BSR v3.7 board and the E-dolly project. It is separate from the upstream
 `Firmware/CHANGELOG.md` (which follows upstream's own "Keep a Changelog"
 release process for the ODrive project) so the two don't get tangled
-together. Branch: `bsr-v3.7`.
+together. Branch: `main`.
 
 The remote named `origin` in this repo is still the public upstream
 `odriverobotics/ODrive` repository - it must **never** be pushed to.
@@ -313,12 +313,10 @@ DRV8302 and DRV8303 ones say they do not. To be measured on the bench.
 A v3.8 board can be fixed in firmware alone: set `TIM_1_8_DEADTIME_CLOCKS` to
 70 in `Firmware/Board/v3/Inc/main.h`. The firmware of this branch is unchanged.
 
----
+### Hardware - older boards removed (2026-12-29)
 
-## When pushing to GitHub
-
-These commits are currently local-only on `bsr-v3.7` (the `origin` remote
-is upstream's public repo and must not receive them). Once BSR's own
-private repository is reachable, push `bsr-v3.7` there and update this
-note. Patch files (`000N-*.patch`, via `git format-patch`) and a
-`bsr-odrive-v3.7.zip` snapshot are kept as an interim backup until then.
+`hardware/` now holds the v3.8.1 board only. Removed from `main`: the v3.7
+Altium project (`hardware/bsr-drive-v3.7/`), the ODrive v2/v3 sources with the
+v3.7 `BSR_controller` outputs (`hardware/ODriveHardware/`) and their libraries
+(`hardware/Altium_libs/`). They stay in the history, at commit `d1c1d892`, and
+must not be built. The ODrive licence notice is kept with the v3.8.1 files.
