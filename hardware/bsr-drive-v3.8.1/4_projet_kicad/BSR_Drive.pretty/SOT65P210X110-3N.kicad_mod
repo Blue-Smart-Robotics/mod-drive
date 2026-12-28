@@ -342,7 +342,7 @@
 		(uuid "cc48a01a-1b40-4e1a-9138-a7ff248c6124")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-323_SC-70.step"
+	(model "${KIPRJMOD}/BSR_Drive.3dshapes/SOT-323_SC-70.step"
 		(offset
 			(xyz 0 0 0)
 		)

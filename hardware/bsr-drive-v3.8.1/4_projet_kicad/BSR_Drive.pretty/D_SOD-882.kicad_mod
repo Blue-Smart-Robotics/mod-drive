@@ -230,7 +230,7 @@
 		(uuid "6bb158d3-b975-45d3-927e-e2185758521d")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-882.step"
+	(model "${KIPRJMOD}/BSR_Drive.3dshapes/D_SOD-882.step"
 		(offset
 			(xyz 0 0 0)
 		)

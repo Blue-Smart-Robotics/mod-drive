@@ -410,7 +410,7 @@
 		(uuid "7456a98e-948b-4d10-94bd-bedde4e9ac75")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/CP_Elec_10x12.5.step"
+	(model "${KIPRJMOD}/BSR_Drive.3dshapes/CP_Elec_10x12.5.step"
 		(offset
 			(xyz 0 0 0)
 		)

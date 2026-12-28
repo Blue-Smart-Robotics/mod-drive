@@ -261,7 +261,7 @@
 		(uuid "a226687e-3a72-423e-ba72-e87ecd124e7f")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123F.step"
+	(model "${KIPRJMOD}/BSR_Drive.3dshapes/D_SOD-123F.step"
 		(offset
 			(xyz 0 0 0)
 		)

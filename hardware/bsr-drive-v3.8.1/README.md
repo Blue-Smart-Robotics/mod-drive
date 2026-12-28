@@ -4,9 +4,13 @@ Commande deux moteurs, 12 à 56 V continus, 140,5 x 50 mm, 4 couches, cuivre 70 
 
 **Statut au 28 décembre 2026 : conception terminée, aucune carte v3.8.1 n'a encore été fabriquée.** Remplace la v3.8 (commit d527d1d), à ne pas fabriquer telle quelle. Toutes les valeurs ci-dessous sont calculées ou simulées. La mise en vente suppose la réussite des essais du dossier `6_essais` et le marquage CE.
 
-| Dessus | Dessous |
+![Carte équipée, vue 3D](images/vue_3d.png)
+
+| Dessus, carte équipée | Dessous, carte équipée |
 |---|---|
-| ![Dessus de la carte](images/dessus.png) | ![Dessous de la carte](images/dessous.png) |
+| ![Dessus de la carte équipée](images/dessus_3d.png) | ![Dessous de la carte équipée](images/dessous_3d.png) |
+
+Rendus KiCad 9.0.9 du projet `4_projet_kicad`. Manquent J9 (modèle SolidWorks seulement) et les borniers Phoenix J14, J19, J23 (sans modèle, hors nomenclature d'assemblage). Vues du circuit nu, sans composants : `images/dessus.png`, `images/dessous.png`.
 
 ## Pourquoi une v3.8.1
 
@@ -43,8 +47,8 @@ La v3.8 corrige ces points et refait l'étage de puissance, les masses et tout l
 |---|---|
 | `1_fabrication` | Gerbers et perçages (zip à téléverser), netlist IPC-D-356 pour le test électrique, notes en anglais pour le fabricant |
 | `2_assemblage` | Classeur de nomenclature, fichier d'achat CSV, fichier de placement CSV, plan de montage |
-| `3_schema` | Schéma en PDF, circuit nu en STEP |
-| `4_projet_kicad` | Projet KiCad 9 complet, avec ses bibliothèques et ses modèles 3D (sauf J9, disponible seulement au format SolidWorks). Contrôlé aussi avec KiCad 10 |
+| `3_schema` | Schéma en PDF ; en STEP, le circuit nu et la carte équipée (`BSR_Drive_v3.8.1_carte_equipee.step`, tous les composants sauf J9) |
+| `4_projet_kicad` | Projet KiCad 9 complet, avec ses bibliothèques et tous ses modèles 3D : ceux de la bibliothèque KiCad 9.0.9 sont copiés dans `BSR_Drive.3dshapes` (chemins `${KIPRJMOD}`, aucune bibliothèque à installer), les autres sont intégrés au fichier de la carte. Seul J9 manque, disponible seulement au format SolidWorks. Contrôlé aussi avec KiCad 10 |
 | `6_essais` | Procédure d'essai des premiers exemplaires, 36 essais à cocher |
 | `7_controles` | Rapports des contrôles faits sur ces fichiers |
 

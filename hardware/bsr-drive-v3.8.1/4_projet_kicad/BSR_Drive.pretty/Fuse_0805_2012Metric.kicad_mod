@@ -121,7 +121,7 @@
 		(uuid "e5e1e945-85e9-4d28-b36f-f0e94d790957")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Fuse.3dshapes/Fuse_0805_2012Metric.step"
+	(model "${KIPRJMOD}/BSR_Drive.3dshapes/Fuse_0805_2012Metric.step"
 		(offset
 			(xyz 0 0 0)
 		)

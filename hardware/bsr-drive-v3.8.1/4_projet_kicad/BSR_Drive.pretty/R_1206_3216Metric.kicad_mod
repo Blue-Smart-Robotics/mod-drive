@@ -121,7 +121,7 @@
 		(uuid "adb4460b-a76f-43f4-b865-51a0e21b5a23")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step"
+	(model "${KIPRJMOD}/BSR_Drive.3dshapes/R_1206_3216Metric.step"
 		(offset
 			(xyz 0 0 0)
 		)
