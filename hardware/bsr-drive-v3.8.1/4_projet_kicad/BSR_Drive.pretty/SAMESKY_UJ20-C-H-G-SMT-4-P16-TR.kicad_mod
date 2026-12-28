@@ -225,17 +225,23 @@
 		(thermal_bridge_angle 90)
 		(uuid "3ada8db2-2c6c-42bc-a4f1-88c915e1c1b5")
 	)
-	(pad "A1_B12" smd rect
+	(pad "A1_B12" smd roundrect
 		(at -3.2 -7.345)
 		(size 0.6 1.15)
 		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0)
+		(chamfer_ratio 0.5)
+		(chamfer bottom_right)
 		(solder_mask_margin 0)
 		(uuid "4bdf92fa-0620-4060-80e7-a02afdf22abf")
 	)
-	(pad "A4_B9" smd rect
+	(pad "A4_B9" smd roundrect
 		(at -2.4 -7.345)
 		(size 0.6 1.15)
 		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0)
+		(chamfer_ratio 0.25)
+		(chamfer bottom_left)
 		(solder_mask_margin 0)
 		(uuid "577a19ae-c14f-4dcf-8ddd-588549276c20")
 	)
@@ -267,17 +273,23 @@
 		(solder_mask_margin 0)
 		(uuid "ed81ab7e-934f-4750-94c8-10272664c8ff")
 	)
-	(pad "B1_A12" smd rect
+	(pad "B1_A12" smd roundrect
 		(at 3.2 -7.345)
 		(size 0.6 1.15)
 		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0)
+		(chamfer_ratio 0.5)
+		(chamfer bottom_left)
 		(solder_mask_margin 0)
 		(uuid "5846fef8-84d4-4755-8f2d-975b6b4c65b2")
 	)
-	(pad "B4_A9" smd rect
+	(pad "B4_A9" smd roundrect
 		(at 2.4 -7.345)
 		(size 0.6 1.15)
 		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0)
+		(chamfer_ratio 0.25)
+		(chamfer bottom_right)
 		(solder_mask_margin 0)
 		(uuid "c9f70580-4e16-4f25-b861-e0b493c3c66b")
 	)

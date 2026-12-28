@@ -6,13 +6,14 @@ Tous les contrôles ci-dessous portent sur les fichiers de ce dossier. La v3.7 e
 
 | Contrôle | Méthode | v3.7 | v3.8.1 | Rapport |
 |---|---|---|---|---|
-| Règles de dessin et accord schéma/carte | KiCad 9.0.8, toutes sévérités, écart mini 0,20 mm | 894 violations enregistrées par Altium | 0 erreur, 0 liaison manquante, 1 avertissement sans objet | `KiCad_controle_carte.txt` |
-| Règles électriques du schéma | KiCad 9.0.8 | 29 erreurs après import | 0 erreur, 2 avertissements voulus (retour de mesure de la phase A) | `KiCad_controle_schema.txt` |
-| Passages étroits du cuivre | Fusion puis érosion du cuivre de chaque alimentation | non fait | aucun sous 0,20 mm : l'avertissement de KiCad (0,186 mm) est un faux positif | `Passages_etroits.txt` |
+| Règles de dessin et accord schéma/carte | KiCad 9.0.8 et 10.0.8, toutes sévérités, écart mini 0,20 mm | 894 violations enregistrées par Altium | 0 erreur, 0 avertissement, 0 liaison manquante | `KiCad_controle_carte.txt`, `KiCad10_controle_carte.txt` |
+| Règles électriques du schéma | KiCad 9.0.8 et 10.0.8 | 29 erreurs après import | 0 erreur, 2 avertissements voulus (retour de mesure de la phase A) | `KiCad_controle_schema.txt`, `KiCad10_controle_schema.txt` |
+| Passages étroits du cuivre | Fusion puis érosion du cuivre de chaque alimentation | non fait | aucun sous 0,20 mm, comme pour KiCad | `Passages_etroits.txt` |
 | Relecture indépendante des Gerbers et perçages | Lecture sans KiCad, équipotentielles reconstruites et comparées au schéma : 954 pastilles, 204 équipotentielles | non fait (fichiers périmés) | 0 court-circuit, 0 coupure | `Gerbers_relecture.txt` |
 | Comparaison avec la v3.8 | Gerbers et perçages superposés, couche par couche | | seuls changent les 12 cellules de grille, dessus, et le diamètre des 26 trous de J2 et J3 | `Differences_avec_v3.8.txt` |
 | Cohérence schéma, carte, achats, placement | Comparaison composant par composant | 15 pièces qui ne se montent pas (boîtier différent des pastilles) | 0 différence sur 256 composants | `Coherence.txt` |
 | Limites publiées de JLCPCB (4 couches) | Mesure de chaque piste, trou et anneau | 9 paires de trous trop proches, dont 2 superposées ; cuivre interne jusqu'au bord | respectées ; anneau de 0,15 mm au minimum admis | `Limites_fabricant.txt` |
+| Cuivre au bord des trous non métallisés | Relecture des Gerbers | 0,165 mm aux ergots de J1 | 0,25 mm au moins | `Gerbers_relecture.txt` |
 | Pâte à braser | Surface des fenêtres lue dans les Gerbers | 100 % sous les DRV8301, sur 18 trous ouverts | 56 % sous les DRV8301, 43 % sous les drains | `Pate_a_braser.txt` |
 | Vias percés dans une pastille | Comptage | 305 dans 58 pastilles | 288 dans 17 pastilles thermiques, à boucher et recouvrir | `Vias_dans_pastilles.txt` |
 

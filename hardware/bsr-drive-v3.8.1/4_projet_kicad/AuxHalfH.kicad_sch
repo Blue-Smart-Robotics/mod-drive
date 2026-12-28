@@ -1,26 +1,16 @@
 (kicad_sch
-	(version 20250114
-	)
-	(generator "eeschema"
-	)
-	(generator_version "9.0"
-	)
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
 	(uuid "81eaa39d-4f5c-4ec7-9c87-ec09868264a9")
-	(paper "A3"
-	)
+	(paper "A3")
 	(title_block
-		(title "BSR Drive - demi-pont de frein"
-		)
-		(date "2026-12-28"
-		)
-		(rev "3.8.1"
-		)
-		(company "Blue Smart Robotics"
-		)
-		(comment 1 "Dérivé du matériel ODrive v3 (licence MIT, (c) 2016 Oskar Weigl)"
-		)
-		(comment 2 "Remplace la v3.7 - voir la fiche des modifications"
-		)
+		(title "BSR Drive - demi-pont de frein")
+		(date "2026-12-28")
+		(rev "3.8.1")
+		(company "Blue Smart Robotics")
+		(comment 1 "Dérivé du matériel ODrive v3 (licence MIT, (c) 2016 Oskar Weigl)")
+		(comment 2 "Remplace la v3.7 - voir la fiche des modifications")
 	)
 	(lib_symbols
 		(symbol "BSR_Drive:Condensateur_36"
@@ -35,54 +25,119 @@
 			(on_board yes)
 			(property "Reference" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Value" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Description" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "ki_fp_filters" "*CAPC1608X09L*"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(symbol "Condensateur_36_1_0"
 				(polyline
-					(pts (xy 2.54 2.54) (xy 2.54 -2.54))
-					(stroke (width 0) (type solid))
-					(fill (type none))
+					(pts
+						(xy 2.54 2.54) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy 5.08 2.54) (xy 5.08 -2.54))
-					(stroke (width 0) (type solid))
-					(fill (type none))
+					(pts
+						(xy 5.08 2.54) (xy 5.08 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(pin passive line
 					(at 0 0 0)
 					(length 2.54)
-					(name "1" (effects (font (size 1.27 1.27))))
-					(number "1" (effects (font (size 1.27 1.27))))
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 				(pin passive line
 					(at 7.62 0 180)
 					(length 2.54)
-					(name "2" (effects (font (size 1.27 1.27))))
-					(number "2" (effects (font (size 1.27 1.27))))
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 			)
-			(embedded_fonts no
-			)
+			(embedded_fonts no)
 		)
 		(symbol "BSR_Drive:LM5109BSD_NOPB"
 			(exclude_from_sim no)
@@ -90,92 +145,233 @@
 			(on_board yes)
 			(property "Reference" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Value" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Description" "DRIVER, MOSFET, HALF BRIDGE, WSON-8, 1A"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "ki_fp_filters" "*SON80P400X80_HS-9N*"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(symbol "LM5109BSD_NOPB_1_0"
 				(rectangle
 					(start 25.4 -20.32)
 					(end 0 0)
-					(stroke (width 0.0254) (type solid) (color 128 0 0 1))
-					(fill (type background))
+					(stroke
+						(width 0.0254)
+						(type solid)
+						(color 128 0 0 1)
+					)
+					(fill
+						(type background)
+					)
 				)
 				(pin passive line
 					(at -5.08 -10.16 0)
 					(length 5.08)
-					(name "Thermal_Pad" (effects (font (size 1.27 1.27))))
-					(number "9" (effects (font (size 1.27 1.27))))
+					(name "Thermal_Pad"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 				(pin passive line
 					(at 5.08 5.08 270)
 					(length 5.08)
-					(name "VSS" (effects (font (size 1.27 1.27))))
-					(number "4" (effects (font (size 1.27 1.27))))
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 				(pin passive line
 					(at 5.08 -25.4 90)
 					(length 5.08)
-					(name "LO" (effects (font (size 1.27 1.27))))
-					(number "5" (effects (font (size 1.27 1.27))))
+					(name "LO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 				(pin passive line
 					(at 10.16 5.08 270)
 					(length 5.08)
-					(name "LI" (effects (font (size 1.27 1.27))))
-					(number "3" (effects (font (size 1.27 1.27))))
+					(name "LI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 				(pin passive line
 					(at 10.16 -25.4 90)
 					(length 5.08)
-					(name "HS" (effects (font (size 1.27 1.27))))
-					(number "6" (effects (font (size 1.27 1.27))))
+					(name "HS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 				(pin passive line
 					(at 15.24 5.08 270)
 					(length 5.08)
-					(name "HI" (effects (font (size 1.27 1.27))))
-					(number "2" (effects (font (size 1.27 1.27))))
+					(name "HI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 				(pin passive line
 					(at 15.24 -25.4 90)
 					(length 5.08)
-					(name "HO" (effects (font (size 1.27 1.27))))
-					(number "7" (effects (font (size 1.27 1.27))))
+					(name "HO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 				(pin passive line
 					(at 20.32 5.08 270)
 					(length 5.08)
-					(name "VDD" (effects (font (size 1.27 1.27))))
-					(number "1" (effects (font (size 1.27 1.27))))
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 				(pin passive line
 					(at 20.32 -25.4 90)
 					(length 5.08)
-					(name "HB" (effects (font (size 1.27 1.27))))
-					(number "8" (effects (font (size 1.27 1.27))))
+					(name "HB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 			)
-			(embedded_fonts no
-			)
+			(embedded_fonts no)
 		)
 		(symbol "BSR_Drive:Thermistance_03"
 			(pin_numbers
@@ -189,54 +385,120 @@
 			(on_board yes)
 			(property "Reference" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Value" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Description" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "ki_fp_filters" "*RESC1005X40N*"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(symbol "Thermistance_03_1_0"
 				(polyline
-					(pts (xy 2.54 -1.27) (xy 2.54 1.27) (xy 10.16 1.27) (xy 10.16 -1.27) (xy 2.54 -1.27))
-					(stroke (width 0) (type solid))
-					(fill (type none))
+					(pts
+						(xy 2.54 -1.27) (xy 2.54 1.27) (xy 10.16 1.27) (xy 10.16 -1.27)
+						(xy 2.54 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy 3.81 2.54) (xy 8.89 -2.54) (xy 10.16 -2.54))
-					(stroke (width 0) (type solid))
-					(fill (type none))
+					(pts
+						(xy 3.81 2.54) (xy 8.89 -2.54) (xy 10.16 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(pin passive line
 					(at 0 0 0)
 					(length 2.54)
-					(name "0" (effects (font (size 1.27 1.27))))
-					(number "1" (effects (font (size 1.27 1.27))))
+					(name "0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 				(pin passive line
 					(at 12.7 0 180)
 					(length 2.54)
-					(name "0" (effects (font (size 1.27 1.27))))
-					(number "2" (effects (font (size 1.27 1.27))))
+					(name "0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 			)
-			(embedded_fonts no
-			)
+			(embedded_fonts no)
 		)
 		(symbol "BSR_Drive:MOSFET_N_03"
 			(pin_names
@@ -247,162 +509,394 @@
 			(on_board yes)
 			(property "Reference" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Value" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Description" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "ki_fp_filters" "*SO8FL*"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(symbol "MOSFET_N_03_1_0"
 				(polyline
-					(pts (xy -2.54 5.08) (xy -2.54 3.81))
-					(stroke (width 0) (type solid) (color 0 0 0 1))
-					(fill (type none))
+					(pts
+						(xy -2.54 5.08) (xy -2.54 3.81)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+						(color 0 0 0 1)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy -2.54 3.81) (xy 2.54 3.81))
-					(stroke (width 0) (type solid) (color 0 0 0 1))
-					(fill (type none))
+					(pts
+						(xy -2.54 3.81) (xy 2.54 3.81)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+						(color 0 0 0 1)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy -2.032 2.794) (xy -2.032 0))
-					(stroke (width 0) (type solid) (color 0 0 0 1))
-					(fill (type none))
+					(pts
+						(xy -2.032 2.794) (xy -2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+						(color 0 0 0 1)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy -2.032 2.54) (xy -2.032 0.254))
-					(stroke (width 0) (type solid) (color 0 0 0 1))
-					(fill (type none))
+					(pts
+						(xy -2.032 2.54) (xy -2.032 0.254)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+						(color 0 0 0 1)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(circle
 					(center -2.032 0)
 					(radius 0.508)
-					(stroke (width -0.0001) (type solid) (color 0 0 0 1))
-					(fill (type outline))
+					(stroke
+						(width -0.0001)
+						(type solid)
+						(color 0 0 0 1)
+					)
+					(fill
+						(type outline)
+					)
 				)
 				(polyline
-					(pts (xy -1.524 2.794) (xy -2.54 2.794))
-					(stroke (width 0) (type solid) (color 0 0 0 1))
-					(fill (type none))
+					(pts
+						(xy -1.524 2.794) (xy -2.54 2.794)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+						(color 0 0 0 1)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy -0.762 1.524) (xy 0.762 1.524) (xy 0 2.794) (xy -0.762 1.524))
-					(stroke (width -0.0001) (type solid) (color 0 0 0 1))
-					(fill (type outline))
+					(pts
+						(xy -0.762 1.524) (xy 0.762 1.524) (xy 0 2.794) (xy -0.762 1.524)
+					)
+					(stroke
+						(width -0.0001)
+						(type solid)
+						(color 0 0 0 1)
+					)
+					(fill
+						(type outline)
+					)
 				)
 				(polyline
-					(pts (xy -0.762 -1.778) (xy -2.032 -1.778) (xy -2.032 0))
-					(stroke (width 0) (type solid))
-					(fill (type none))
+					(pts
+						(xy -0.762 -1.778) (xy -2.032 -1.778) (xy -2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy -0.762 -2.54) (xy -0.762 -1.016) (xy 0.508 -1.778) (xy -0.762 -2.54))
-					(stroke (width -0.0001) (type solid) (color 0 0 0 1))
-					(fill (type outline))
+					(pts
+						(xy -0.762 -2.54) (xy -0.762 -1.016) (xy 0.508 -1.778) (xy -0.762 -2.54)
+					)
+					(stroke
+						(width -0.0001)
+						(type solid)
+						(color 0 0 0 1)
+					)
+					(fill
+						(type outline)
+					)
 				)
 				(polyline
-					(pts (xy 0 1.524) (xy 0 0))
-					(stroke (width 0) (type solid) (color 0 0 0 1))
-					(fill (type none))
+					(pts
+						(xy 0 1.524) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+						(color 0 0 0 1)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy 0 1.016) (xy 0 0))
-					(stroke (width 0) (type solid) (color 0 0 0 1))
-					(fill (type none))
+					(pts
+						(xy 0 1.016) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+						(color 0 0 0 1)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy 0 0) (xy -2.54 0))
-					(stroke (width 0) (type solid) (color 0 0 0 1))
-					(fill (type none))
+					(pts
+						(xy 0 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+						(color 0 0 0 1)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy 0 0) (xy -2.54 0))
-					(stroke (width 0) (type solid) (color 0 0 0 1))
-					(fill (type none))
+					(pts
+						(xy 0 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+						(color 0 0 0 1)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy 0.508 -1.016) (xy 0.508 -2.54))
-					(stroke (width 0) (type solid))
-					(fill (type none))
+					(pts
+						(xy 0.508 -1.016) (xy 0.508 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy 0.762 2.794) (xy -0.762 2.794))
-					(stroke (width 0) (type solid) (color 0 0 0 1))
-					(fill (type none))
+					(pts
+						(xy 0.762 2.794) (xy -0.762 2.794)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+						(color 0 0 0 1)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy 2.032 0) (xy 2.032 2.794))
-					(stroke (width 0) (type solid) (color 0 0 0 1))
-					(fill (type none))
+					(pts
+						(xy 2.032 0) (xy 2.032 2.794)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+						(color 0 0 0 1)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy 2.032 0) (xy 2.032 2.54))
-					(stroke (width 0) (type solid) (color 0 0 0 1))
-					(fill (type none))
+					(pts
+						(xy 2.032 0) (xy 2.032 2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+						(color 0 0 0 1)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy 2.032 0) (xy 2.032 -1.778) (xy 0.508 -1.778))
-					(stroke (width 0) (type solid))
-					(fill (type none))
+					(pts
+						(xy 2.032 0) (xy 2.032 -1.778) (xy 0.508 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(circle
 					(center 2.032 0)
 					(radius 0.508)
-					(stroke (width -0.0001) (type solid) (color 0 0 0 1))
-					(fill (type outline))
+					(stroke
+						(width -0.0001)
+						(type solid)
+						(color 0 0 0 1)
+					)
+					(fill
+						(type outline)
+					)
 				)
 				(polyline
-					(pts (xy 2.54 2.794) (xy 1.524 2.794))
-					(stroke (width 0) (type solid) (color 0 0 0 1))
-					(fill (type none))
+					(pts
+						(xy 2.54 2.794) (xy 1.524 2.794)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+						(color 0 0 0 1)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy 2.54 0) (xy 2.032 0))
-					(stroke (width 0) (type solid) (color 0 0 0 1))
-					(fill (type none))
+					(pts
+						(xy 2.54 0) (xy 2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+						(color 0 0 0 1)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy 2.54 0) (xy 2.032 0))
-					(stroke (width 0) (type solid) (color 0 0 0 1))
-					(fill (type none))
+					(pts
+						(xy 2.54 0) (xy 2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+						(color 0 0 0 1)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(pin passive line
 					(at -5.08 0 0)
 					(length 2.54)
-					(name "S" (effects (font (size 1.27 1.27))))
-					(number "S" (effects (font (size 1.27 1.27))))
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 				(pin passive line
 					(at -2.54 7.62 270)
 					(length 2.54)
-					(name "G" (effects (font (size 1.27 1.27))))
-					(number "G" (effects (font (size 1.27 1.27))))
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 				(pin passive line
 					(at 5.08 0 180)
 					(length 2.54)
-					(name "D" (effects (font (size 1.27 1.27))))
-					(number "D" (effects (font (size 1.27 1.27))))
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 			)
-			(embedded_fonts no
-			)
+			(embedded_fonts no)
 		)
 		(symbol "BSR_Drive:M3_Spade_Terminal_v1_b_b"
 			(pin_numbers
@@ -416,44 +910,88 @@
 			(on_board yes)
 			(property "Reference" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Value" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Description" "M3 Spade Terminal"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "ki_fp_filters" "*M3{space}Spade{space}Hole*"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(symbol "M3_Spade_Terminal_v1_b_b_1_0"
 				(circle
 					(center 0 -5.08)
 					(radius 2.538)
-					(stroke (width 0) (type solid))
-					(fill (type none))
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(pin passive line
 					(at 0 0 270)
 					(length 5.08)
-					(name "1" (effects (font (size 1.27 1.27))))
-					(number "1" (effects (font (size 1.27 1.27))))
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 			)
-			(embedded_fonts no
-			)
+			(embedded_fonts no)
 		)
 		(symbol "BSR_Drive:Condensateur_37"
 			(pin_numbers
@@ -467,54 +1005,119 @@
 			(on_board yes)
 			(property "Reference" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Value" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Description" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "ki_fp_filters" "*CAPC1608X09L*"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(symbol "Condensateur_37_1_0"
 				(polyline
-					(pts (xy 2.54 2.54) (xy 2.54 -2.54))
-					(stroke (width 0) (type solid))
-					(fill (type none))
+					(pts
+						(xy 2.54 2.54) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy 5.08 2.54) (xy 5.08 -2.54))
-					(stroke (width 0) (type solid))
-					(fill (type none))
+					(pts
+						(xy 5.08 2.54) (xy 5.08 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(pin passive line
 					(at 0 0 0)
 					(length 2.54)
-					(name "1" (effects (font (size 1.27 1.27))))
-					(number "1" (effects (font (size 1.27 1.27))))
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 				(pin passive line
 					(at 7.62 0 180)
 					(length 2.54)
-					(name "2" (effects (font (size 1.27 1.27))))
-					(number "2" (effects (font (size 1.27 1.27))))
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 			)
-			(embedded_fonts no
-			)
+			(embedded_fonts no)
 		)
 		(symbol "BSR_Drive:Resistance_33"
 			(pin_numbers
@@ -528,49 +1131,108 @@
 			(on_board yes)
 			(property "Reference" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Value" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Description" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "ki_fp_filters" "*RESC1608X06L*"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(symbol "Resistance_33_1_0"
 				(polyline
-					(pts (xy 2.54 -1.27) (xy 2.54 1.27) (xy 10.16 1.27) (xy 10.16 -1.27) (xy 2.54 -1.27))
-					(stroke (width 0) (type solid))
-					(fill (type none))
+					(pts
+						(xy 2.54 -1.27) (xy 2.54 1.27) (xy 10.16 1.27) (xy 10.16 -1.27)
+						(xy 2.54 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(pin passive line
 					(at 0 0 0)
 					(length 2.54)
-					(name "0" (effects (font (size 1.27 1.27))))
-					(number "1" (effects (font (size 1.27 1.27))))
+					(name "0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 				(pin passive line
 					(at 12.7 0 180)
 					(length 2.54)
-					(name "0" (effects (font (size 1.27 1.27))))
-					(number "2" (effects (font (size 1.27 1.27))))
+					(name "0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 			)
-			(embedded_fonts no
-			)
+			(embedded_fonts no)
 		)
 		(symbol "BSR_Drive:Schottky_02"
 			(pin_names
@@ -581,84 +1243,191 @@
 			(on_board yes)
 			(property "Reference" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Value" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Description" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "ki_fp_filters" "*DIOM5436X265N*"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(symbol "Schottky_02_1_0"
 				(polyline
-					(pts (xy -2.54 -6.604) (xy -2.54 -7.62))
-					(stroke (width 0) (type solid))
-					(fill (type none))
+					(pts
+						(xy -2.54 -6.604) (xy -2.54 -7.62)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy -2.54 -7.62) (xy 2.54 -7.62))
-					(stroke (width 0) (type solid))
-					(fill (type none))
+					(pts
+						(xy -2.54 -7.62) (xy 2.54 -7.62)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy -1.524 -6.604) (xy -2.54 -6.604))
-					(stroke (width 0) (type solid))
-					(fill (type none))
+					(pts
+						(xy -1.524 -6.604) (xy -2.54 -6.604)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy 0 -7.62) (xy 0 -5.08))
-					(stroke (width 0) (type solid))
-					(fill (type none))
+					(pts
+						(xy 0 -7.62) (xy 0 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy 0 -7.62) (xy 2.54 -12.7) (xy -2.54 -12.7) (xy 0 -7.62))
-					(stroke (width 0) (type solid))
-					(fill (type background))
+					(pts
+						(xy 0 -7.62) (xy 2.54 -12.7) (xy -2.54 -12.7) (xy 0 -7.62)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
 				)
 				(polyline
-					(pts (xy 0 -15.24) (xy 0 -12.7))
-					(stroke (width 0) (type solid))
-					(fill (type none))
+					(pts
+						(xy 0 -15.24) (xy 0 -12.7)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy 1.524 -8.636) (xy 2.54 -8.636))
-					(stroke (width 0) (type solid))
-					(fill (type none))
+					(pts
+						(xy 1.524 -8.636) (xy 2.54 -8.636)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy 2.54 -8.636) (xy 2.54 -7.62))
-					(stroke (width 0) (type solid))
-					(fill (type none))
+					(pts
+						(xy 2.54 -8.636) (xy 2.54 -7.62)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(pin passive line
 					(at 0 -2.54 270)
 					(length 2.54)
-					(name "K" (effects (font (size 1.27 1.27))))
-					(number "1" (effects (font (size 1.27 1.27))))
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 				(pin passive line
 					(at 0 -17.78 90)
 					(length 2.54)
-					(name "A" (effects (font (size 1.27 1.27))))
-					(number "2" (effects (font (size 1.27 1.27))))
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 			)
-			(embedded_fonts no
-			)
+			(embedded_fonts no)
 		)
 		(symbol "BSR_Drive:1868076_v2_m"
 			(pin_numbers
@@ -669,50 +1438,107 @@
 			(on_board yes)
 			(property "Reference" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Value" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Description" "CONN TERM BLOCK 2POS 7.62MM"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "ki_fp_filters" "*1868076*"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(symbol "1868076_v2_m_1_0"
 				(rectangle
 					(start -5.08 -10.16)
 					(end 2.54 -5.08)
-					(stroke (width 0.0254) (type solid) (color 128 0 0 1))
-					(fill (type background))
+					(stroke
+						(width 0.0254)
+						(type solid)
+						(color 128 0 0 1)
+					)
+					(fill
+						(type background)
+					)
 				)
 				(pin passive line
 					(at -2.54 0 270)
 					(length 5.08)
-					(name "2" (effects (font (size 1.27 1.27))))
-					(number "2" (effects (font (size 1.27 1.27))))
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 				(pin passive line
 					(at 0 0 270)
 					(length 5.08)
-					(name "1" (effects (font (size 1.27 1.27))))
-					(number "1" (effects (font (size 1.27 1.27))))
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 			)
-			(embedded_fonts no
-			)
+			(embedded_fonts no)
 		)
 		(symbol "BSR_Drive:Ferrite_03"
 			(exclude_from_sim no)
@@ -720,50 +1546,107 @@
 			(on_board yes)
 			(property "Reference" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Value" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Description" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "ki_fp_filters" "*BLM31AJ601SH1K*"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(symbol "Ferrite_03_1_0"
 				(rectangle
 					(start 2.54 -5.08)
 					(end -5.08 -15.24)
-					(stroke (width 0) (type solid) (color 128 0 0 1))
-					(fill (type background))
+					(stroke
+						(width 0)
+						(type solid)
+						(color 128 0 0 1)
+					)
+					(fill
+						(type background)
+					)
 				)
 				(pin passive line
 					(at -2.54 0 270)
 					(length 5.08)
-					(name "2" (effects (font (size 1.27 1.27))))
-					(number "2" (effects (font (size 1.27 1.27))))
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 				(pin passive line
 					(at 0 0 270)
 					(length 5.08)
-					(name "1" (effects (font (size 1.27 1.27))))
-					(number "1" (effects (font (size 1.27 1.27))))
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 			)
-			(embedded_fonts no
-			)
+			(embedded_fonts no)
 		)
 		(symbol "BSR_Drive:Resistance_34"
 			(pin_numbers
@@ -777,50 +1660,107 @@
 			(on_board yes)
 			(property "Reference" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Value" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Description" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "ki_fp_filters" "*RESC3216X60N*"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(symbol "Resistance_34_1_0"
 				(rectangle
 					(start 1.27 -5.08)
 					(end -1.27 -12.7)
-					(stroke (width 0) (type solid) (color 128 0 0 1))
-					(fill (type background))
+					(stroke
+						(width 0)
+						(type solid)
+						(color 128 0 0 1)
+					)
+					(fill
+						(type background)
+					)
 				)
 				(pin passive line
 					(at 0 0 270)
 					(length 5.08)
-					(name "1" (effects (font (size 1.27 1.27))))
-					(number "1" (effects (font (size 1.27 1.27))))
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 				(pin passive line
 					(at 0 -17.78 90)
 					(length 5.08)
-					(name "2" (effects (font (size 1.27 1.27))))
-					(number "2" (effects (font (size 1.27 1.27))))
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 			)
-			(embedded_fonts no
-			)
+			(embedded_fonts no)
 		)
 		(symbol "BSR_Drive:Condensateur_38"
 			(pin_numbers
@@ -834,64 +1774,143 @@
 			(on_board yes)
 			(property "Reference" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Value" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Description" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "ki_fp_filters" "*CAPC1608X90N*"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(symbol "Condensateur_38_1_0"
 				(polyline
-					(pts (xy -2.54 -5.588) (xy 2.54 -5.588))
-					(stroke (width 0) (type solid))
-					(fill (type none))
+					(pts
+						(xy -2.54 -5.588) (xy 2.54 -5.588)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy -2.54 -7.112) (xy 2.54 -7.112))
-					(stroke (width 0) (type solid))
-					(fill (type none))
+					(pts
+						(xy -2.54 -7.112) (xy 2.54 -7.112)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy 0 -5.588) (xy 0 -5.08))
-					(stroke (width 0) (type solid))
-					(fill (type none))
+					(pts
+						(xy 0 -5.588) (xy 0 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy 0 -7.62) (xy 0 -7.112))
-					(stroke (width 0) (type solid))
-					(fill (type none))
+					(pts
+						(xy 0 -7.62) (xy 0 -7.112)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(pin passive line
 					(at 0 0 270)
 					(length 5.08)
-					(name "1" (effects (font (size 1.27 1.27))))
-					(number "1" (effects (font (size 1.27 1.27))))
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 				(pin passive line
 					(at 0 -12.7 90)
 					(length 5.08)
-					(name "2" (effects (font (size 1.27 1.27))))
-					(number "2" (effects (font (size 1.27 1.27))))
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 			)
-			(embedded_fonts no
-			)
+			(embedded_fonts no)
 		)
 		(symbol "BSR_Drive:Resistance_35"
 			(pin_numbers
@@ -905,394 +1924,811 @@
 			(on_board yes)
 			(property "Reference" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Value" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Description" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "ki_fp_filters" "*RESC1608X55N*"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(symbol "Resistance_35_1_0"
 				(polyline
-					(pts (xy 2.54 -1.27) (xy 2.54 1.27) (xy 10.16 1.27) (xy 10.16 -1.27) (xy 2.54 -1.27))
-					(stroke (width 0) (type solid))
-					(fill (type none))
+					(pts
+						(xy 2.54 -1.27) (xy 2.54 1.27) (xy 10.16 1.27) (xy 10.16 -1.27)
+						(xy 2.54 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(pin passive line
 					(at 0 0 0)
 					(length 2.54)
-					(name "0" (effects (font (size 1.27 1.27))))
-					(number "1" (effects (font (size 1.27 1.27))))
+					(name "0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 				(pin passive line
 					(at 12.7 0 180)
 					(length 2.54)
-					(name "0" (effects (font (size 1.27 1.27))))
-					(number "2" (effects (font (size 1.27 1.27))))
+					(name "0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 			)
-			(embedded_fonts no
-			)
+			(embedded_fonts no)
 		)
 		(symbol "BSR_Drive:AGND_SIGNAL_GROUND"
-			(power
-			)
+			(power)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(property "Reference" "#PWR"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Value" "AGND"
 				(at 0 -6.35 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Description" "Power symbol creates a global label with name 'AGND'"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "ki_keywords" "power-flag"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(symbol "AGND_SIGNAL_GROUND_0_0"
 				(polyline
-					(pts (xy -2.54 -2.54) (xy 2.54 -2.54) (xy 0 -5.08) (xy -2.54 -2.54))
-					(stroke (width 0.254) (type solid))
-					(fill (type none))
+					(pts
+						(xy -2.54 -2.54) (xy 2.54 -2.54) (xy 0 -5.08) (xy -2.54 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy 0 0) (xy 0 -2.54))
-					(stroke (width 0.254) (type solid))
-					(fill (type none))
+					(pts
+						(xy 0 0) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(pin power_in line
 					(at 0 0 0)
 					(length 0)
 					(hide yes)
-					(name "AGND" (effects (font (size 1.27 1.27))))
-					(number "" (effects (font (size 1.27 1.27))))
+					(name "AGND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 			)
-			(embedded_fonts no
-			)
+			(embedded_fonts no)
 		)
 		(symbol "BSR_Drive:AVCC_BAR"
-			(power
-			)
+			(power)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(property "Reference" "#PWR"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Value" "AVCC"
 				(at 0 -3.81 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Description" "Power symbol creates a global label with name 'AVCC'"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "ki_keywords" "power-flag"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(symbol "AVCC_BAR_0_0"
 				(polyline
-					(pts (xy -1.27 -2.54) (xy 1.27 -2.54))
-					(stroke (width 0.254) (type solid))
-					(fill (type none))
+					(pts
+						(xy -1.27 -2.54) (xy 1.27 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy 0 0) (xy 0 -2.54))
-					(stroke (width 0.254) (type solid))
-					(fill (type none))
+					(pts
+						(xy 0 0) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(pin power_in line
 					(at 0 0 0)
 					(length 0)
 					(hide yes)
-					(name "AVCC" (effects (font (size 1.27 1.27))))
-					(number "" (effects (font (size 1.27 1.27))))
+					(name "AVCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 			)
-			(embedded_fonts no
-			)
+			(embedded_fonts no)
 		)
 		(symbol "BSR_Drive:DCBUS_ARROW"
-			(power
-			)
+			(power)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(property "Reference" "#PWR"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Value" "DCBUS"
 				(at 0 -3.81 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Description" "Power symbol creates a global label with name 'DCBUS'"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "ki_keywords" "power-flag"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(symbol "DCBUS_ARROW_0_0"
 				(polyline
-					(pts (xy -0.635 -1.27) (xy 0.635 -1.27) (xy 0 -2.54) (xy -0.635 -1.27))
-					(stroke (width 0.254) (type solid))
-					(fill (type none))
+					(pts
+						(xy -0.635 -1.27) (xy 0.635 -1.27) (xy 0 -2.54) (xy -0.635 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy 0 0) (xy 0 -1.27))
-					(stroke (width 0.254) (type solid))
-					(fill (type none))
+					(pts
+						(xy 0 0) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(pin power_in line
 					(at 0 0 0)
 					(length 0)
 					(hide yes)
-					(name "DCBUS" (effects (font (size 1.27 1.27))))
-					(number "" (effects (font (size 1.27 1.27))))
+					(name "DCBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 			)
-			(embedded_fonts no
-			)
+			(embedded_fonts no)
 		)
 		(symbol "BSR_Drive:GND_POWER_GROUND"
-			(power
-			)
+			(power)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(property "Reference" "#PWR"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Value" "GND"
 				(at 0 -6.35 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Description" "Power symbol creates a global label with name 'GND'"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "ki_keywords" "power-flag"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(symbol "GND_POWER_GROUND_0_0"
 				(polyline
-					(pts (xy -2.54 -2.54) (xy 2.54 -2.54))
-					(stroke (width 0.254) (type solid))
-					(fill (type none))
+					(pts
+						(xy -2.54 -2.54) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy -1.778 -3.302) (xy 1.778 -3.302))
-					(stroke (width 0.254) (type solid))
-					(fill (type none))
+					(pts
+						(xy -1.778 -3.302) (xy 1.778 -3.302)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy -1.016 -4.064) (xy 1.016 -4.064))
-					(stroke (width 0.254) (type solid))
-					(fill (type none))
+					(pts
+						(xy -1.016 -4.064) (xy 1.016 -4.064)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy -0.254 -4.826) (xy 0.254 -4.826))
-					(stroke (width 0.254) (type solid))
-					(fill (type none))
+					(pts
+						(xy -0.254 -4.826) (xy 0.254 -4.826)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy 0 0) (xy 0 -2.54))
-					(stroke (width 0.254) (type solid))
-					(fill (type none))
+					(pts
+						(xy 0 0) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(pin power_in line
 					(at 0 0 0)
 					(length 0)
 					(hide yes)
-					(name "GND" (effects (font (size 1.27 1.27))))
-					(number "" (effects (font (size 1.27 1.27))))
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 			)
-			(embedded_fonts no
-			)
+			(embedded_fonts no)
 		)
 		(symbol "BSR_Drive:GVDD_CIRCLE"
-			(power
-			)
+			(power)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(property "Reference" "#PWR"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Value" "GVDD"
 				(at 0 -3.81 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Description" "Power symbol creates a global label with name 'GVDD'"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "ki_keywords" "power-flag"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(symbol "GVDD_CIRCLE_0_0"
 				(polyline
-					(pts (xy 0 0) (xy 0 -1.27))
-					(stroke (width 0.254) (type solid))
-					(fill (type none))
+					(pts
+						(xy 0 0) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(circle
 					(center 0 -1.905)
 					(radius 0.635)
-					(stroke (width 0.127) (type solid))
-					(fill (type none))
+					(stroke
+						(width 0.127)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(pin power_in line
 					(at 0 0 0)
 					(length 0)
 					(hide yes)
-					(name "GVDD" (effects (font (size 1.27 1.27))))
-					(number "" (effects (font (size 1.27 1.27))))
+					(name "GVDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 			)
-			(embedded_fonts no
-			)
+			(embedded_fonts no)
 		)
 		(symbol "BSR_Drive:PGND_POWER_GROUND"
-			(power
-			)
+			(power)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(property "Reference" "#PWR"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Value" "PGND"
 				(at 0 -6.35 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Description" "Power symbol creates a global label with name 'PGND'"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "ki_keywords" "power-flag"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(symbol "PGND_POWER_GROUND_0_0"
 				(polyline
-					(pts (xy -2.54 -2.54) (xy 2.54 -2.54))
-					(stroke (width 0.254) (type solid))
-					(fill (type none))
+					(pts
+						(xy -2.54 -2.54) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy -1.778 -3.302) (xy 1.778 -3.302))
-					(stroke (width 0.254) (type solid))
-					(fill (type none))
+					(pts
+						(xy -1.778 -3.302) (xy 1.778 -3.302)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy -1.016 -4.064) (xy 1.016 -4.064))
-					(stroke (width 0.254) (type solid))
-					(fill (type none))
+					(pts
+						(xy -1.016 -4.064) (xy 1.016 -4.064)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy -0.254 -4.826) (xy 0.254 -4.826))
-					(stroke (width 0.254) (type solid))
-					(fill (type none))
+					(pts
+						(xy -0.254 -4.826) (xy 0.254 -4.826)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(polyline
-					(pts (xy 0 0) (xy 0 -2.54))
-					(stroke (width 0.254) (type solid))
-					(fill (type none))
+					(pts
+						(xy 0 0) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
 				)
 				(pin power_in line
 					(at 0 0 0)
 					(length 0)
 					(hide yes)
-					(name "PGND" (effects (font (size 1.27 1.27))))
-					(number "" (effects (font (size 1.27 1.27))))
+					(name "PGND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 			)
-			(embedded_fonts no
-			)
+			(embedded_fonts no)
 		)
-		(symbol "Device:NetTie_2"
+		(symbol "BSR_Drive:NetTie_2"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1305,61 +2741,129 @@
 			(on_board yes)
 			(property "Reference" "NT"
 				(at 0 1.27 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Value" "NetTie_2"
 				(at 0 -1.27 0)
-				(effects (font (size 1.27 1.27)))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Datasheet" "~"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "Description" "Net tie, 2 pins"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "ki_keywords" "net tie short"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(property "ki_fp_filters" "Net*Tie*"
 				(at 0 0 0)
-				(effects (font (size 1.27 1.27)) (hide yes))
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
 			)
 			(symbol "NetTie_2_0_1"
 				(polyline
-					(pts (xy -1.27 0) (xy 1.27 0))
-					(stroke (width 0.254) (type default))
-					(fill (type none))
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
 				)
 			)
 			(symbol "NetTie_2_1_1"
 				(pin passive line
 					(at -2.54 0 0)
 					(length 2.54)
-					(name "1" (effects (font (size 1.27 1.27))))
-					(number "1" (effects (font (size 1.27 1.27))))
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 				(pin passive line
 					(at 2.54 0 180)
 					(length 2.54)
-					(name "2" (effects (font (size 1.27 1.27))))
-					(number "2" (effects (font (size 1.27 1.27))))
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 				)
 			)
-			(embedded_fonts no
-			)
+			(embedded_fonts no)
 		)
 	)
 	(text "MOSFET : NTMFS6H801NT1G"
 		(exclude_from_sim no)
 		(at 226.06 134.62 0)
-		(effects (font (size 1.27 1.27)) (justify bottom))
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify bottom)
+		)
 		(uuid "b6204a16-3b04-40ec-aa42-fbeeb98fd985")
 	)
 	(junction
@@ -1489,404 +2993,796 @@
 		(uuid "e897625c-d542-468e-b834-c56b33c78acf")
 	)
 	(wire
-		(pts (xy 208.28 137.16) (xy 208.28 139.7))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 208.28 137.16) (xy 208.28 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "02146f4f-7ec6-4186-b0c8-946e0bf14e5d")
 	)
 	(wire
-		(pts (xy 162.56 139.7) (xy 160.02 139.7))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 162.56 139.7) (xy 160.02 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "04f50c66-ac57-47a0-9c61-af5645693a2d")
 	)
 	(wire
-		(pts (xy 226.06 170.18) (xy 215.9 170.18))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 226.06 170.18) (xy 215.9 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "0594a7bf-25ab-4eeb-8c4c-ee05e9b6c415")
 	)
 	(wire
-		(pts (xy 208.28 124.46) (xy 205.74 124.46))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 208.28 124.46) (xy 205.74 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "088ee561-b694-4464-aeaa-b974406259d0")
 	)
 	(wire
-		(pts (xy 215.9 139.7) (xy 215.9 142.24))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 215.9 139.7) (xy 215.9 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "09746c57-bda7-40eb-88fc-69ea2a84e230")
 	)
 	(wire
-		(pts (xy 205.74 124.46) (xy 205.74 111.76))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 205.74 124.46) (xy 205.74 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "0a7e9913-6cf3-4647-a942-dfee8c8e74cb")
 	)
 	(wire
-		(pts (xy 198.12 139.7) (xy 208.28 139.7))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 198.12 139.7) (xy 208.28 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "0b6b5018-e013-414e-9e98-e7c303bd1c4a")
 	)
 	(wire
-		(pts (xy 259.08 91.44) (xy 259.08 88.9))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 259.08 91.44) (xy 259.08 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "11849694-3abd-496e-8b6d-d82a020b9072")
 	)
 	(wire
-		(pts (xy 190.5 149.86) (xy 190.5 157.48))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 190.5 149.86) (xy 190.5 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "1903051f-c156-4398-8977-38b3ef251bdd")
 	)
 	(wire
-		(pts (xy 109.22 139.7) (xy 109.22 134.62))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 109.22 139.7) (xy 109.22 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "1cd44553-b201-449e-aaec-279e5a1eb4b5")
 	)
 	(wire
-		(pts (xy 134.62 109.22) (xy 134.62 109.22))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 134.62 109.22) (xy 134.62 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "1f6de0f2-8929-4255-ae51-228e441970a4")
 	)
 	(wire
-		(pts (xy 243.84 170.18) (xy 243.84 200.66))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 243.84 170.18) (xy 243.84 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "2399f3c7-fc86-4f58-9387-9f89087aa446")
 	)
 	(wire
-		(pts (xy 256.54 167.64) (xy 269.24 167.64))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 256.54 167.64) (xy 269.24 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "269d9bf6-0bca-4996-a76d-2f5ce6e3ef7a")
 	)
 	(wire
-		(pts (xy 226.06 139.7) (xy 215.9 139.7))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 226.06 139.7) (xy 215.9 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "26f9c588-1a1f-43dc-98bf-f3496889938f")
 	)
 	(wire
-		(pts (xy 109.22 121.92) (xy 109.22 124.46))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 109.22 121.92) (xy 109.22 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "27f17eb2-2a00-490f-aa30-3089ed3cfd9c")
 	)
 	(wire
-		(pts (xy 129.54 124.46) (xy 124.46 124.46))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 129.54 124.46) (xy 124.46 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "27fd6c59-c99d-4ce5-9ffe-a8b1040e9863")
 	)
 	(wire
-		(pts (xy 190.5 162.56) (xy 162.56 162.56))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 190.5 162.56) (xy 162.56 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "2b10cdd5-88d6-483a-a4b3-6d6e9e31953d")
 	)
 	(wire
-		(pts (xy 279.4 78.74) (xy 269.24 78.74))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 279.4 78.74) (xy 269.24 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "3072be72-8a11-4790-9510-4713fb778bb3")
 	)
 	(wire
-		(pts (xy 256.54 167.64) (xy 256.54 165.1))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 256.54 167.64) (xy 256.54 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "31fbbf2c-9b52-4f2c-83ff-5dffa074a122")
 	)
 	(wire
-		(pts (xy 208.28 134.62) (xy 208.28 137.16))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 208.28 134.62) (xy 208.28 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "3800d46b-ae4e-45a2-87e0-dd0fede3317e")
 	)
 	(wire
-		(pts (xy 109.22 149.86) (xy 109.22 139.7))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 109.22 149.86) (xy 109.22 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "44886b29-9b41-4dc9-91e0-7878543fe78c")
 	)
 	(wire
-		(pts (xy 264.16 170.18) (xy 243.84 170.18))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 264.16 170.18) (xy 243.84 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "47e5b620-e2c6-46d3-bfc5-e5a9003ee1a5")
 	)
 	(wire
-		(pts (xy 198.12 154.94) (xy 208.28 154.94))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 198.12 154.94) (xy 208.28 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "534c5ca7-033e-4bf5-bf3e-4f516faa6630")
 	)
 	(wire
-		(pts (xy 83.82 149.86) (xy 83.82 157.48))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 83.82 149.86) (xy 83.82 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "5a0dd8a2-3995-4106-8e6e-84e94c99917b")
 	)
 	(wire
-		(pts (xy 243.84 137.16) (xy 243.84 167.64))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 243.84 137.16) (xy 243.84 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "5a26270f-3070-4cd6-9168-dc36cbe45e06")
 	)
 	(wire
-		(pts (xy 160.02 134.62) (xy 170.18 134.62))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 160.02 134.62) (xy 170.18 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "5ad632ad-221c-4e88-8440-540cf7a59c1c")
 	)
 	(wire
-		(pts (xy 198.12 129.54) (xy 208.28 129.54))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 198.12 129.54) (xy 208.28 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "5e0421b6-e434-4108-981d-693d2d1bf18e")
 	)
 	(wire
-		(pts (xy 208.28 154.94) (xy 215.9 154.94))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 208.28 154.94) (xy 215.9 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "5eeb6814-ea78-4ed5-b59b-d92132caf6aa")
 	)
 	(wire
-		(pts (xy 162.56 162.56) (xy 162.56 139.7))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 162.56 162.56) (xy 162.56 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "63c87938-c3d8-4284-bd1c-62a9901df20a")
 	)
 	(wire
-		(pts (xy 264.16 170.18) (xy 264.16 165.1))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 264.16 170.18) (xy 264.16 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "64d6d902-c835-409a-aaf9-1b43a99206c2")
 	)
 	(wire
-		(pts (xy 259.08 81.28) (xy 259.08 78.74))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 259.08 81.28) (xy 259.08 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "6b26427f-85bd-42a8-9e50-26c220d97b79")
 	)
 	(wire
-		(pts (xy 198.12 127) (xy 198.12 129.54))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 198.12 127) (xy 198.12 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "6c30a74e-7c88-4ec0-b746-ee03c8048690")
 	)
 	(wire
-		(pts (xy 215.9 170.18) (xy 215.9 154.94))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 215.9 170.18) (xy 215.9 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "720e7760-d5f0-4e29-b0e8-ab8fd4f825d4")
 	)
 	(wire
-		(pts (xy 259.08 78.74) (xy 269.24 78.74))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 259.08 78.74) (xy 269.24 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "7363154a-f719-4c7f-93da-8ea42a0e06f1")
 	)
 	(wire
-		(pts (xy 170.18 134.62) (xy 170.18 132.08))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 170.18 134.62) (xy 170.18 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "777909da-d533-413a-b17e-ca93bc2ee522")
 	)
 	(wire
-		(pts (xy 269.24 170.18) (xy 264.16 170.18))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 269.24 170.18) (xy 264.16 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "797db2a5-bbaf-48d7-a2f1-3fb9975b8123")
 	)
 	(wire
-		(pts (xy 190.5 157.48) (xy 203.2 157.48))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 190.5 157.48) (xy 203.2 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "7d05712d-3eda-4962-9cbc-0f90a0a9ffdb")
 	)
 	(wire
-		(pts (xy 198.12 114.3) (xy 208.28 114.3))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 198.12 114.3) (xy 208.28 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "7ee4038d-9ecc-4508-800a-fe0247697539")
 	)
 	(wire
-		(pts (xy 170.18 124.46) (xy 160.02 124.46))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 170.18 124.46) (xy 160.02 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "7f46e0ed-dd5a-4280-9d1b-6eb6b6302704")
 	)
 	(wire
-		(pts (xy 124.46 124.46) (xy 109.22 124.46))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 124.46 124.46) (xy 109.22 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "80961edf-0f5c-4c36-80b9-d31d890f7d85")
 	)
 	(wire
-		(pts (xy 215.9 129.54) (xy 215.9 127))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 215.9 129.54) (xy 215.9 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "8626bd3b-ca30-4379-b4cc-55631f00d975")
 	)
 	(wire
-		(pts (xy 208.28 129.54) (xy 215.9 129.54))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 208.28 129.54) (xy 215.9 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "8ac96b56-742e-481c-901b-de32c3d3ed70")
 	)
 	(wire
-		(pts (xy 109.22 124.46) (xy 109.22 127))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 109.22 124.46) (xy 109.22 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "9091088e-f229-4393-800b-e5c7128753b0")
 	)
 	(wire
-		(pts (xy 198.12 152.4) (xy 198.12 154.94))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 198.12 152.4) (xy 198.12 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "92bc63f8-e836-4957-b560-6590d9ae2bdc")
 	)
 	(wire
-		(pts (xy 162.56 106.68) (xy 190.5 106.68))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 162.56 106.68) (xy 190.5 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "96a585b9-d026-45fe-ac60-77391f27d3af")
 	)
 	(wire
-		(pts (xy 203.2 106.68) (xy 205.74 106.68))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 203.2 106.68) (xy 205.74 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "9ebf4909-c950-4b67-96a8-9c6eca6a9580")
 	)
 	(wire
-		(pts (xy 208.28 137.16) (xy 243.84 137.16))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 208.28 137.16) (xy 243.84 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "a4965f9b-770f-4aa9-a220-3985ae36905d")
 	)
 	(wire
-		(pts (xy 129.54 139.7) (xy 109.22 139.7))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 129.54 139.7) (xy 109.22 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "a6319d93-4bf2-40bf-af97-0bcc81e646b4")
 	)
 	(wire
-		(pts (xy 198.12 142.24) (xy 198.12 139.7))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 198.12 142.24) (xy 198.12 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "a876da9a-23fe-4906-be16-3a8be9e1aaae")
 	)
 	(wire
-		(pts (xy 162.56 129.54) (xy 162.56 106.68))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 162.56 129.54) (xy 162.56 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "aa72fc85-4e23-4f74-90cc-272c47d419cc")
 	)
 	(wire
-		(pts (xy 203.2 157.48) (xy 203.2 149.86))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 203.2 157.48) (xy 203.2 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "ace78eb1-e411-4f24-8f32-91c818fafb0e")
 	)
 	(wire
-		(pts (xy 205.74 106.68) (xy 205.74 111.76))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 205.74 106.68) (xy 205.74 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "b3c14278-6539-4d97-934f-4bad4c84f340")
 	)
 	(wire
-		(pts (xy 93.98 149.86) (xy 83.82 149.86))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 93.98 149.86) (xy 83.82 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "b884a3a9-7c3d-4ff5-9109-d74d87a4922e")
 	)
 	(wire
-		(pts (xy 170.18 134.62) (xy 208.28 134.62))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 170.18 134.62) (xy 208.28 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "b93d98e9-fea6-4da0-9d74-7567671dcf0a")
 	)
 	(wire
-		(pts (xy 203.2 149.86) (xy 208.28 149.86))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 203.2 149.86) (xy 208.28 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "b976c9ed-899a-4477-a700-8595a7c610b5")
 	)
 	(wire
-		(pts (xy 170.18 109.22) (xy 170.18 124.46))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 170.18 109.22) (xy 170.18 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "beaad2e0-f8d3-4adb-8746-fd778cb1ad23")
 	)
 	(wire
-		(pts (xy 109.22 157.48) (xy 109.22 149.86))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 109.22 157.48) (xy 109.22 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "c21c4cce-c206-4d49-be15-32e902ae55fb")
 	)
 	(wire
-		(pts (xy 160.02 129.54) (xy 162.56 129.54))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 160.02 129.54) (xy 162.56 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "c8563435-aca4-40b3-9f54-d526b62202cc")
 	)
 	(wire
-		(pts (xy 208.28 114.3) (xy 215.9 114.3))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 208.28 114.3) (xy 215.9 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "cc9ed6a5-8b89-4e7d-b790-a0eb3d3824ef")
 	)
 	(wire
-		(pts (xy 149.86 109.22) (xy 170.18 109.22))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 149.86 109.22) (xy 170.18 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "d2a273a4-c07d-4e1a-af10-4207e4e58503")
 	)
 	(wire
-		(pts (xy 208.28 139.7) (xy 215.9 139.7))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 208.28 139.7) (xy 215.9 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "d33898a9-5a48-420e-8552-35910ea98aa2")
 	)
 	(wire
-		(pts (xy 215.9 114.3) (xy 215.9 116.84))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 215.9 114.3) (xy 215.9 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "da38faf0-c342-4dca-9333-daf7b17b1686")
 	)
 	(wire
-		(pts (xy 134.62 109.22) (xy 124.46 109.22))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 134.62 109.22) (xy 124.46 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "e016eedb-94d1-4064-aeea-010842f6e584")
 	)
 	(wire
-		(pts (xy 198.12 116.84) (xy 198.12 114.3))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 198.12 116.84) (xy 198.12 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "e17d8159-a3b0-4d6a-94ee-6856944170b8")
 	)
 	(wire
-		(pts (xy 208.28 114.3) (xy 208.28 104.14))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 208.28 114.3) (xy 208.28 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "e1ceec99-9def-4227-82d9-f0b6a38bc7dd")
 	)
 	(wire
-		(pts (xy 187.96 111.76) (xy 187.96 124.46))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 187.96 111.76) (xy 187.96 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "e6ac142b-0ac8-4356-acb2-ebe8942ab58c")
 	)
 	(wire
-		(pts (xy 203.2 162.56) (xy 203.2 157.48))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 203.2 162.56) (xy 203.2 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "eb862878-6b8c-4143-ab9d-4f6e3ad72389")
 	)
 	(wire
-		(pts (xy 124.46 109.22) (xy 124.46 124.46))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 124.46 109.22) (xy 124.46 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "f1c4d780-59f7-441f-9c6c-520a62fa8e9e")
 	)
 	(wire
-		(pts (xy 208.28 129.54) (xy 208.28 134.62))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 208.28 129.54) (xy 208.28 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "f3373749-1264-4478-be2d-314b0c5d33d5")
 	)
 	(wire
-		(pts (xy 243.84 167.64) (xy 256.54 167.64))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 243.84 167.64) (xy 256.54 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "f3e517d8-135f-47d9-acad-4fe42e6f0143")
 	)
 	(wire
-		(pts (xy 205.74 111.76) (xy 187.96 111.76))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 205.74 111.76) (xy 187.96 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "f5c22159-a961-49e7-93b3-52566b5fb64f")
 	)
 	(wire
-		(pts (xy 208.28 154.94) (xy 208.28 165.1))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 208.28 154.94) (xy 208.28 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "f7dcfd45-9e1f-4f3f-8bdf-57eb91faaa20")
 	)
 	(wire
-		(pts (xy 215.9 154.94) (xy 215.9 152.4))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 215.9 154.94) (xy 215.9 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "fa0a4713-0f01-4ab2-a0af-b33a6c5b6ae4")
 	)
 	(wire
-		(pts (xy 187.96 124.46) (xy 190.5 124.46))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 187.96 124.46) (xy 190.5 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "fa2dae2d-cd88-4343-b1a0-7965fb971c7d")
 	)
 	(wire
-		(pts (xy 144.78 157.48) (xy 144.78 149.86))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 144.78 157.48) (xy 144.78 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "fde0bdff-a92f-4483-ac44-393eee5eba2b")
 	)
 	(wire
-		(pts (xy 269.24 91.44) (xy 259.08 91.44))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 269.24 91.44) (xy 259.08 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "fdf645c2-e3e5-4b04-a042-7cbaa777c091")
 	)
 	(hierarchical_label "H"
-		(shape bidirectional
-		)
+		(shape bidirectional)
 		(at 129.54 129.54 180)
-		(effects (font (size 1.27 1.27)) (justify right))
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
 		(uuid "23f98c41-3375-4e05-9e4a-6061f1112f49")
 	)
 	(hierarchical_label "L"
-		(shape bidirectional
-		)
+		(shape bidirectional)
 		(at 129.54 134.62 180)
-		(effects (font (size 1.27 1.27)) (justify right))
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
 		(uuid "6f4d79c7-18de-44ef-b2a1-e83a065da726")
 	)
 	(hierarchical_label "TEMP"
-		(shape passive
-		)
+		(shape passive)
 		(at 279.4 78.74 0)
-		(effects (font (size 1.27 1.27)) (justify left))
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
 		(uuid "cc018f48-ee50-4f27-b863-f7f821fa1d1e")
 	)
 	(symbol
@@ -1900,23 +3796,44 @@
 		(uuid "03bd834c-951f-47fc-b253-5fe3e677d233")
 		(property "Reference" "#PWR?"
 			(at 109.22 157.48 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Value" "PGND"
 			(at 109.22 163.83 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Footprint" ""
 			(at 109.22 157.48 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 109.22 157.48 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Description" ""
 			(at 109.22 157.48 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin ""
 			(uuid "7a4b8fd1-8dc2-45cc-b615-486370e91719")
@@ -1941,23 +3858,48 @@
 		(uuid "0c7c772b-307e-4ea7-ae13-f3b36a8a6855")
 		(property "Reference" "J22"
 			(at 261.622 157.482 0)
-			(effects (font (size 1.27 1.27)) (justify right bottom))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
 		)
 		(property "Value" "M3"
 			(at 261.62 154.94 0)
-			(effects (font (size 1.27 1.27)) (justify right bottom))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
 		)
 		(property "Footprint" "BSR_Drive:M3_Spade_Hole"
 			(at 264.16 165.1 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Datasheet" ""
 			(at 264.16 165.1 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Description" "M3 Spade Terminal"
 			(at 264.16 165.1 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "1"
 			(uuid "b810777c-2aaf-4b6c-aada-aaa78bbf89c2")
@@ -1982,35 +3924,75 @@
 		(uuid "14b0cc9f-04da-47b4-a1ea-cfbc194fddc0")
 		(property "Reference" "R76"
 			(at 227.33 147.32 0)
-			(effects (font (size 1.27 1.27)) (justify left bottom))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
 		)
 		(property "Value" "2.2R"
 			(at 227.33 149.86 0)
-			(effects (font (size 1.27 1.27)) (justify left bottom))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
 		)
 		(property "Footprint" "BSR_Drive:R_1206_3216Metric"
 			(at 226.06 139.7 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Datasheet" ""
 			(at 226.06 139.7 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Description" "Résistance 2,2 Ohm 1 % 0,75 W tenue aux impulsions, 1206 (amortisseurs)"
 			(at 226.06 139.7 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Tenue" "0.75W"
 			(at 226.06 139.7 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Fabricant" "Vishay"
 			(at 226.06 139.7 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "MPN" "CRCW12062R20FKEAHP"
 			(at 226.06 139.7 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "1"
 			(uuid "522b5c54-e467-4a7d-a304-a6878563546c")
@@ -2038,35 +4020,75 @@
 		(uuid "16fd0022-b7f3-4dcf-8ccf-c17b45ae4ca6")
 		(property "Reference" "C61"
 			(at 112.014 131.826 90)
-			(effects (font (size 1.27 1.27)) (justify right bottom))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
 		)
 		(property "Value" "1uF"
 			(at 112.014 134.366 90)
-			(effects (font (size 1.27 1.27)) (justify right bottom))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
 		)
 		(property "Footprint" "BSR_Drive:CAPC1608X09L"
 			(at 109.22 134.62 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Datasheet" ""
 			(at 109.22 134.62 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Description" "Céramique 1 µF 25 V X7R, 0603 (GVDD, avec C100 et C101 de 4,7 µF)"
 			(at 109.22 134.62 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Tenue" "25V"
 			(at 109.22 134.62 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Fabricant" "Murata"
 			(at 109.22 134.62 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "MPN" "GRM188R71E105KA12D"
 			(at 109.22 134.62 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "1"
 			(uuid "ae46ffa4-8787-4b0c-90c7-81fe4140e8ce")
@@ -2094,23 +4116,48 @@
 		(uuid "2704521f-d88c-4c88-95cc-568329511055")
 		(property "Reference" "J21"
 			(at 254.002 157.482 0)
-			(effects (font (size 1.27 1.27)) (justify right bottom))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
 		)
 		(property "Value" "M3"
 			(at 254 154.94 0)
-			(effects (font (size 1.27 1.27)) (justify right bottom))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
 		)
 		(property "Footprint" "BSR_Drive:M3_Spade_Hole"
 			(at 256.54 165.1 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Datasheet" ""
 			(at 256.54 165.1 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Description" "M3 Spade Terminal"
 			(at 256.54 165.1 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "1"
 			(uuid "c8fa6e86-f6d7-4e07-9d60-33e3d8419153")
@@ -2135,23 +4182,44 @@
 		(uuid "2b41e1d6-c64a-436b-8027-7971f3019196")
 		(property "Reference" "#PWR?"
 			(at 83.82 157.48 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Value" "GND"
 			(at 83.82 163.83 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Footprint" ""
 			(at 83.82 157.48 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 83.82 157.48 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Description" ""
 			(at 83.82 157.48 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin ""
 			(uuid "d5fdafb4-1c20-4318-ad6c-5069a3e6e468")
@@ -2176,31 +4244,66 @@
 		(uuid "404eb585-a15e-49dc-82b1-06383347e465")
 		(property "Reference" "R51"
 			(at 192.786 105.156 0)
-			(effects (font (size 1.27 1.27)) (justify left bottom))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
 		)
 		(property "Value" "10R"
 			(at 192.786 110.744 0)
-			(effects (font (size 1.27 1.27)) (justify left bottom))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
 		)
 		(property "Footprint" "BSR_Drive:R_0603_1608Metric"
 			(at 190.5 106.68 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Datasheet" ""
 			(at 190.5 106.68 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Description" "Résistance de grille 10 Ohm 1 %, 0603"
 			(at 190.5 106.68 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Fabricant" "Yageo"
 			(at 190.5 106.68 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "MPN" "RC0603FR-0710RL"
 			(at 190.5 106.68 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "1"
 			(uuid "b7bf92f7-b83c-42d9-adfc-74efc1a60721")
@@ -2228,35 +4331,75 @@
 		(uuid "426962b0-345f-4ad8-8d4c-a15699cd78f5")
 		(property "Reference" "C99"
 			(at 228.854 164.846 0)
-			(effects (font (size 1.27 1.27)) (justify left bottom))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
 		)
 		(property "Value" "2.2nF"
 			(at 228.854 167.386 0)
-			(effects (font (size 1.27 1.27)) (justify left bottom))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
 		)
 		(property "Footprint" "BSR_Drive:C_0603_1608Metric"
 			(at 226.06 157.48 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Datasheet" ""
 			(at 226.06 157.48 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Description" "Céramique 2,2 nF 100 V C0G, 0603 (amortisseurs)"
 			(at 226.06 157.48 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Tenue" "100V"
 			(at 226.06 157.48 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Fabricant" "Murata"
 			(at 226.06 157.48 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "MPN" "GRM1885C2A222JA01D"
 			(at 226.06 157.48 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "1"
 			(uuid "486ce5cc-89b4-48a4-aeb6-a418b69de430")
@@ -2284,35 +4427,75 @@
 		(uuid "4719b549-dd53-4eaa-95ce-d067d3a61831")
 		(property "Reference" "C59"
 			(at 172.974 129.286 90)
-			(effects (font (size 1.27 1.27)) (justify left bottom))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
 		)
 		(property "Value" "220nF"
 			(at 172.974 131.826 90)
-			(effects (font (size 1.27 1.27)) (justify left bottom))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
 		)
 		(property "Footprint" "BSR_Drive:CAPC1608X09L"
 			(at 170.18 124.46 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Datasheet" ""
 			(at 170.18 124.46 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Description" "Céramique 0,22 µF 50 V X7R, 0603 (amorçage des grilles hautes)"
 			(at 170.18 124.46 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Tenue" "50V"
 			(at 170.18 124.46 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Fabricant" "Murata"
 			(at 170.18 124.46 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "MPN" "GRM188R71H224KAC4D"
 			(at 170.18 124.46 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "1"
 			(uuid "2638a15a-f014-4d6b-8fb4-0c15703b4c36")
@@ -2340,31 +4523,67 @@
 		(uuid "4fcd5189-7794-477d-a4e2-570125cc83b3")
 		(property "Reference" "Q28"
 			(at 218.694 149.606 90)
-			(effects (font (size 1.27 1.27)) (justify right bottom))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
 		)
 		(property "Value" "NTMFS6H801NT1G"
 			(at 214.63 151.13 90)
-			(effects (font (size 1.27 1.27)) (justify right bottom) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+				(hide yes)
+			)
 		)
 		(property "Footprint" "BSR_Drive:SO8FL"
 			(at 215.9 147.32 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Datasheet" ""
 			(at 215.9 147.32 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Description" "MOSFET N 80 V, 2,8 mOhm max, Qg 64 nC, SO-8FL 5x6"
 			(at 215.9 147.32 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Fabricant" "onsemi"
 			(at 215.9 147.32 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "MPN" "NTMFS6H801NT1G"
 			(at 215.9 147.32 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "S"
 			(uuid "418d2d9f-b566-4293-871b-5226e7d48d63")
@@ -2395,23 +4614,44 @@
 		(uuid "64ac296c-715a-43da-9588-61dabc1713e6")
 		(property "Reference" "#PWR?"
 			(at 243.84 200.66 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Value" "PGND"
 			(at 243.84 207.01 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Footprint" ""
 			(at 243.84 200.66 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 243.84 200.66 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Description" ""
 			(at 243.84 200.66 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin ""
 			(uuid "7ce565d9-8231-45fd-b90e-ce4a856fca86")
@@ -2428,8 +4668,7 @@
 	(symbol
 		(lib_id "BSR_Drive:1868076_v2_m")
 		(at 269.24 170.18 90)
-		(mirror x
-		)
+		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2438,31 +4677,67 @@
 		(uuid "6d42ba4f-4fb0-48c6-8523-1de86392cd8a")
 		(property "Reference" "J23"
 			(at 274.32 175.26 90)
-			(effects (font (size 1.27 1.27)) (justify right bottom))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
 		)
 		(property "Value" "FREIN"
 			(at 268.732 165.1 90)
-			(effects (font (size 1.27 1.27)) (justify right bottom) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+				(hide yes)
+			)
 		)
 		(property "Footprint" "BSR_Drive:1868076"
 			(at 269.24 170.18 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Datasheet" ""
 			(at 269.24 170.18 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Description" "Bornier 2 points au pas de 7,62 mm (option)"
 			(at 269.24 170.18 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Fabricant" "Phoenix Contact"
 			(at 269.24 170.18 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "MPN" "1868076"
 			(at 269.24 170.18 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "1"
 			(uuid "2170e0f9-e081-411c-a1c5-6d1b777e466f")
@@ -2490,23 +4765,44 @@
 		(uuid "6fa6d70f-9151-4967-8de6-5e49e23f374b")
 		(property "Reference" "#PWR?"
 			(at 208.28 165.1 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Value" "PGND"
 			(at 208.28 171.45 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Footprint" ""
 			(at 208.28 165.1 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 208.28 165.1 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Description" ""
 			(at 208.28 165.1 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin ""
 			(uuid "51bfd68c-2117-4588-90d9-4d61f5e534bc")
@@ -2531,31 +4827,67 @@
 		(uuid "7018a02f-0687-4923-b59e-c73a25b67aea")
 		(property "Reference" "R49"
 			(at 272.034 70.866 90)
-			(effects (font (size 1.27 1.27)) (justify right bottom))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
 		)
 		(property "Value" "NTC 10k"
 			(at 268.986 86.106 90)
-			(effects (font (size 1.27 1.27)) (justify right bottom) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+				(hide yes)
+			)
 		)
 		(property "Footprint" "BSR_Drive:RESC1005X40N"
 			(at 269.24 78.74 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Datasheet" ""
 			(at 269.24 78.74 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Description" "Thermistance 10 kOhm 1 % B3380, -55 à +150 °C, 0402"
 			(at 269.24 78.74 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Fabricant" "Murata"
 			(at 269.24 78.74 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "MPN" "NCU15XH103F6SRC"
 			(at 269.24 78.74 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "1"
 			(uuid "48c10db5-16bd-4f9c-a453-aaeacbe19c9d")
@@ -2583,23 +4915,44 @@
 		(uuid "7248b89a-de37-435f-bed1-a60a60c3c680")
 		(property "Reference" "#PWR?"
 			(at 208.28 104.14 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Value" "DCBUS"
 			(at 208.28 100.33 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Footprint" ""
 			(at 208.28 104.14 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 208.28 104.14 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Description" ""
 			(at 208.28 104.14 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin ""
 			(uuid "cebfb8dc-f420-4329-b28a-f62a7297c5b8")
@@ -2624,23 +4977,44 @@
 		(uuid "794b003c-9546-4c55-a678-14482f3bd690")
 		(property "Reference" "#PWR?"
 			(at 144.78 157.48 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Value" "PGND"
 			(at 144.78 163.83 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Footprint" ""
 			(at 144.78 157.48 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 144.78 157.48 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Description" ""
 			(at 144.78 157.48 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin ""
 			(uuid "b543c655-c0db-472c-a2ff-df8423d88554")
@@ -2665,23 +5039,44 @@
 		(uuid "7e741999-8f2e-4fa4-b981-ddb88ff30dd7")
 		(property "Reference" "#PWR?"
 			(at 109.22 121.92 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Value" "GVDD"
 			(at 109.22 118.11 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Footprint" ""
 			(at 109.22 121.92 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 109.22 121.92 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Description" ""
 			(at 109.22 121.92 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin ""
 			(uuid "b89d30e4-2dc5-4605-b398-31645110ce66")
@@ -2706,31 +5101,66 @@
 		(uuid "94cb3c15-a043-4a2a-a1c9-3a879c6ae5bc")
 		(property "Reference" "R50"
 			(at 270.764 83.566 90)
-			(effects (font (size 1.27 1.27)) (justify left bottom))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
 		)
 		(property "Value" "3.3k"
 			(at 270.764 86.106 90)
-			(effects (font (size 1.27 1.27)) (justify left bottom))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
 		)
 		(property "Footprint" "BSR_Drive:RESC1608X06L"
 			(at 269.24 78.74 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Datasheet" ""
 			(at 269.24 78.74 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Description" "Résistance 3,3 kOhm 1 %, 0603"
 			(at 269.24 78.74 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Fabricant" "Yageo"
 			(at 269.24 78.74 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "MPN" "RC0603FR-073K3L"
 			(at 269.24 78.74 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "1"
 			(uuid "698120cf-1141-44eb-9ffc-f854bb3916cf")
@@ -2758,23 +5188,44 @@
 		(uuid "a2fb3bbf-a1ba-459b-be8a-7d87e11f747e")
 		(property "Reference" "#PWR?"
 			(at 269.24 91.44 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Value" "GND"
 			(at 269.24 97.79 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Footprint" ""
 			(at 269.24 91.44 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 269.24 91.44 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Description" ""
 			(at 269.24 91.44 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin ""
 			(uuid "0aa39287-5d68-41aa-aa3b-c10e595b1767")
@@ -2799,31 +5250,67 @@
 		(uuid "afdb0e0c-8967-41f2-a40e-88203a9fa4bc")
 		(property "Reference" "U6"
 			(at 134.62 147.32 90)
-			(effects (font (size 1.27 1.27)) (justify right bottom))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
 		)
 		(property "Value" "LM5109BSD/NOPB"
 			(at 134.62 119.38 90)
-			(effects (font (size 1.27 1.27)) (justify right bottom) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+				(hide yes)
+			)
 		)
 		(property "Footprint" "BSR_Drive:SON80P400X80_HS-9N"
 			(at 134.62 144.78 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Datasheet" ""
 			(at 134.62 144.78 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Description" "Commande de demi-pont 100 V, WSON-8"
 			(at 134.62 144.78 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Fabricant" "Texas Instruments"
 			(at 134.62 144.78 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "MPN" "LM5109BSD/NOPB"
 			(at 134.62 144.78 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "1"
 			(uuid "731989e8-8f88-4d1e-a020-73730865a0df")
@@ -2872,31 +5359,67 @@
 		(uuid "b1bbfb32-bd29-4385-a5e1-da7c66690957")
 		(property "Reference" "Q25"
 			(at 200.914 124.206 90)
-			(effects (font (size 1.27 1.27)) (justify right bottom))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
 		)
 		(property "Value" "NTMFS6H801NT1G"
 			(at 196.85 125.73 90)
-			(effects (font (size 1.27 1.27)) (justify right bottom) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+				(hide yes)
+			)
 		)
 		(property "Footprint" "BSR_Drive:SO8FL"
 			(at 198.12 121.92 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Datasheet" ""
 			(at 198.12 121.92 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Description" "MOSFET N 80 V, 2,8 mOhm max, Qg 64 nC, SO-8FL 5x6"
 			(at 198.12 121.92 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Fabricant" "onsemi"
 			(at 198.12 121.92 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "MPN" "NTMFS6H801NT1G"
 			(at 198.12 121.92 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "S"
 			(uuid "5e1e9c08-91ea-46c0-8904-4c36a8352136")
@@ -2927,31 +5450,67 @@
 		(uuid "c83f770b-6bb8-4472-bff1-704e35058e51")
 		(property "Reference" "Q27"
 			(at 200.914 149.606 90)
-			(effects (font (size 1.27 1.27)) (justify right bottom))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
 		)
 		(property "Value" "NTMFS6H801NT1G"
 			(at 196.85 151.13 90)
-			(effects (font (size 1.27 1.27)) (justify right bottom) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+				(hide yes)
+			)
 		)
 		(property "Footprint" "BSR_Drive:SO8FL"
 			(at 198.12 147.32 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Datasheet" ""
 			(at 198.12 147.32 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Description" "MOSFET N 80 V, 2,8 mOhm max, Qg 64 nC, SO-8FL 5x6"
 			(at 198.12 147.32 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Fabricant" "onsemi"
 			(at 198.12 147.32 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "MPN" "NTMFS6H801NT1G"
 			(at 198.12 147.32 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "S"
 			(uuid "06c9719e-37a9-413e-b60f-6995e4e770f5")
@@ -2982,35 +5541,75 @@
 		(uuid "d7a8deef-19fc-4c06-8db5-6b62df895567")
 		(property "Reference" "C58"
 			(at 261.874 86.106 90)
-			(effects (font (size 1.27 1.27)) (justify right bottom))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
 		)
 		(property "Value" "2.2uF"
 			(at 261.874 88.646 90)
-			(effects (font (size 1.27 1.27)) (justify right bottom))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
 		)
 		(property "Footprint" "BSR_Drive:CAPC1608X09L"
 			(at 259.08 88.9 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Datasheet" ""
 			(at 259.08 88.9 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Description" "Céramique 2,2 µF 10 V X7R, 0603"
 			(at 259.08 88.9 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Tenue" "10V"
 			(at 259.08 88.9 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Fabricant" "Murata"
 			(at 259.08 88.9 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "MPN" "GRM188R71A225KE15D"
 			(at 259.08 88.9 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "1"
 			(uuid "0f8dfdf5-1e06-43b1-8811-e8141c664d46")
@@ -3038,31 +5637,67 @@
 		(uuid "d9389553-ab3d-49d6-969c-8011a99d2eaf")
 		(property "Reference" "D2"
 			(at 136.906 114.554 90)
-			(effects (font (size 1.27 1.27)) (justify left bottom))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
 		)
 		(property "Value" "MBR1H100SFT3G"
 			(at 134.112 106.426 90)
-			(effects (font (size 1.27 1.27)) (justify left bottom) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
 		)
 		(property "Footprint" "BSR_Drive:D_SOD-123F"
 			(at 152.4 109.22 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Datasheet" ""
 			(at 152.4 109.22 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Description" "Schottky 100 V 1 A, SOD-123FL"
 			(at 152.4 109.22 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Fabricant" "onsemi"
 			(at 152.4 109.22 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "MPN" "MBR1H100SFT3G"
 			(at 152.4 109.22 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "1"
 			(uuid "f745b56c-a1a2-4bea-b18c-70997ed6e594")
@@ -3090,23 +5725,44 @@
 		(uuid "dc301e28-6549-4eb7-bb89-3f56bb252adf")
 		(property "Reference" "#PWR?"
 			(at 269.24 66.04 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Value" "AVCC"
 			(at 269.24 62.23 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Footprint" ""
 			(at 269.24 66.04 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 269.24 66.04 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Description" ""
 			(at 269.24 66.04 0)
-			(effects (font (size 1.27 1.27)))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin ""
 			(uuid "b2c8055e-e3ac-4682-82c3-68ea0f73d1b5")
@@ -3131,31 +5787,67 @@
 		(uuid "e04d4262-dc66-465c-866f-d82ba4d9339a")
 		(property "Reference" "Q26"
 			(at 218.694 124.206 90)
-			(effects (font (size 1.27 1.27)) (justify right bottom))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
 		)
 		(property "Value" "NTMFS6H801NT1G"
 			(at 214.63 125.73 90)
-			(effects (font (size 1.27 1.27)) (justify right bottom) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+				(hide yes)
+			)
 		)
 		(property "Footprint" "BSR_Drive:SO8FL"
 			(at 215.9 121.92 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Datasheet" ""
 			(at 215.9 121.92 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Description" "MOSFET N 80 V, 2,8 mOhm max, Qg 64 nC, SO-8FL 5x6"
 			(at 215.9 121.92 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Fabricant" "onsemi"
 			(at 215.9 121.92 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "MPN" "NTMFS6H801NT1G"
 			(at 215.9 121.92 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "S"
 			(uuid "37751e77-ca6c-4dca-b982-cbb706ecb51d")
@@ -3186,31 +5878,66 @@
 		(uuid "e21bc8c4-b803-44e1-8df0-717c4173ef3e")
 		(property "Reference" "R54"
 			(at 192.786 161.036 0)
-			(effects (font (size 1.27 1.27)) (justify left bottom))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
 		)
 		(property "Value" "10R"
 			(at 192.786 166.624 0)
-			(effects (font (size 1.27 1.27)) (justify left bottom))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
 		)
 		(property "Footprint" "BSR_Drive:R_0603_1608Metric"
 			(at 190.5 162.56 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Datasheet" ""
 			(at 190.5 162.56 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Description" "Résistance de grille 10 Ohm 1 %, 0603"
 			(at 190.5 162.56 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Fabricant" "Yageo"
 			(at 190.5 162.56 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "MPN" "RC0603FR-0710RL"
 			(at 190.5 162.56 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "1"
 			(uuid "616521b8-5309-4a46-b2de-8eeeccb104b9")
@@ -3228,7 +5955,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:NetTie_2")
+		(lib_id "BSR_Drive:NetTie_2")
 		(at 96.52 149.86 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3238,23 +5965,48 @@
 		(uuid "5b63a4c8-f403-5c98-9464-51955d62fced")
 		(property "Reference" "NT1"
 			(at 94 146.7778 0)
-			(effects (font (size 1.27 1.27)) (justify left))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "GND-PGND"
 			(at 91.5 153.7778 0)
-			(effects (font (size 1.27 1.27)) (justify left))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "BSR_Drive:NetTie_GND_PGND"
 			(at 99.06 149.86 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Datasheet" ""
 			(at 99.06 149.86 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(property "Description" ""
 			(at 99.06 149.86 0)
-			(effects (font (size 1.27 1.27)) (hide yes))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "1"
 			(uuid "67ff166b-ea22-56e6-a0fe-603c32627cda")
@@ -3272,8 +6024,13 @@
 		)
 	)
 	(wire
-		(pts (xy 99.06 149.86) (xy 109.22 149.86))
-		(stroke (width 0) (type default))
+		(pts
+			(xy 99.06 149.86) (xy 109.22 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "25cd789f-873e-591e-ad84-bb9d838ce612")
 	)
 )

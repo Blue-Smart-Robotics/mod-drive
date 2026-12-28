@@ -301,7 +301,11 @@ DRV8302 and DRV8303 ones say they do not. To be measured on the bench.
   simulated 2 A. PMEG2010BELD is rated 3 A and fits the same pads.
 - R21 and R39 are 47k: about 190 ns.
 - J2 and J3 holes are 1.0 mm instead of 0.9 mm.
-- Nothing else changed: see `7_controles/Differences_avec_v3.8.txt`.
+- USB connector J1: the corners of four pads are cut, so copper stays 0.25 mm
+  away from the locating holes (0.165 mm before). A 0.19 mm wide ground neck on
+  the back is removed. The board now passes the KiCad 9 and KiCad 10 design rules
+  with no error and no warning. Nothing else in these files changed.
+- Nothing else changed since v3.8: see `7_controles/Differences_avec_v3.8.txt`.
 
 A v3.8 board can be fixed in firmware alone: set `TIM_1_8_DEADTIME_CLOCKS` to
 70 in `Firmware/Board/v3/Inc/main.h`. The firmware of this branch is unchanged.

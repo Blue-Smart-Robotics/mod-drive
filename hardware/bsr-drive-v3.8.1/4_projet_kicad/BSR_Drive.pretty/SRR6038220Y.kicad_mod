@@ -298,4 +298,15 @@
 		(uuid "98d9ffb6-6371-4802-87b3-f25a374009a8")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/BSR_Drive.3dshapes/Bourns_SRR6038.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

@@ -18,6 +18,7 @@ La v3.8 gardait un défaut hérité de la v3.7 : le temps mort de 150 ns du DRV8
 | Résistance de grille | 10 Ω | 15 Ω, avec une diode d'ouverture rapide en parallèle (D6 à D17) |
 | Temps mort du DRV8301 (R21, R39) | 33 kΩ, 150 ns | 47 kΩ, 190 ns |
 | Trous de J2 et J3 | 0,90 mm | 1,00 mm, pour des broches carrées de 0,64 mm |
+| Prise USB J1 : cuivre des pastilles au trou des ergots | 0,165 mm | 0,25 mm (coins de quatre pastilles coupés) |
 
 **D6 à D17 : PMEG2010BELD, pas PMEG3005EL.** Chaque ouverture y fait passer une pointe de 2 A (simulation). La PMEG3005EL, retenue d'abord, n'est garantie que pour 1 A en répétitif ; la PMEG2010BELD l'est pour 3 A, sur les mêmes pastilles.
 
@@ -43,7 +44,7 @@ La v3.8 corrige ces points et refait l'étage de puissance, les masses et tout l
 | `1_fabrication` | Gerbers et perçages (zip à téléverser), netlist IPC-D-356 pour le test électrique, notes en anglais pour le fabricant |
 | `2_assemblage` | Classeur de nomenclature, fichier d'achat CSV, fichier de placement CSV, plan de montage |
 | `3_schema` | Schéma en PDF, circuit nu en STEP |
-| `4_projet_kicad` | Projet KiCad 9 complet, avec ses bibliothèques |
+| `4_projet_kicad` | Projet KiCad 9 complet, avec ses bibliothèques et ses modèles 3D. Contrôlé aussi avec KiCad 10 |
 | `6_essais` | Procédure d'essai des premiers exemplaires, 36 essais à cocher |
 | `7_controles` | Rapports des contrôles faits sur ces fichiers |
 
