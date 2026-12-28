@@ -305,6 +305,9 @@ DRV8302 and DRV8303 ones say they do not. To be measured on the bench.
   away from the locating holes (0.165 mm before). A 0.19 mm wide ground neck on
   the back is removed. The board now passes the KiCad 9 and KiCad 10 design rules
   with no error and no warning. Nothing else in these files changed.
+- Solder mask is green. The manufacturing notes asked for blue and the KiCad file
+  said black. PCBWay keeps the mask webs between pins that are 0.20 mm apart (U2,
+  U4, U5, U7, J1) in green only; other colours need 0.22 mm. No copper changed.
 - Nothing else changed since v3.8: see `7_controles/Differences_avec_v3.8.txt`.
 
 A v3.8 board can be fixed in firmware alone: set `TIM_1_8_DEADTIME_CLOCKS` to

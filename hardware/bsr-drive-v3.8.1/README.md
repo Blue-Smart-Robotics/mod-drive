@@ -52,7 +52,7 @@ Le micrologiciel adapté est dans `Firmware/`, sur la même branche. Certains do
 
 ## Commander les 5 premières cartes
 
-1. Envoyer au fabricant le zip des Gerbers et le PDF des notes. Lui faire confirmer par écrit : cuivre 70 µm sur les quatre couches, isolement de 0,20 mm dans ce cuivre, anneaux de 0,15 mm, vias bouchés à la résine et recouverts, empilage.
+1. Envoyer au fabricant le zip des Gerbers et le PDF des notes. Lui faire confirmer par écrit : cuivre 70 µm sur les quatre couches, isolement de 0,20 mm dans ce cuivre, anneaux de 0,15 mm, vias bouchés à la résine et recouverts, empilage, **vernis vert** avec ses barrettes entre les broches de U2, U4, U5, U7 et J1 (0,20 mm d'écart : dans une autre couleur, PCBWay les perd [sous 0,22 mm](https://www.pcbway.com/helpcenter/soldermask_issues/Soldermask_bridge.html)).
 2. Faire confirmer par le fournisseur la référence exacte de J9 (XT60 à 4 contacts de signal) et l'ordre de ses contacts, plan coté en main. Faire de même pour les cotes des condensateurs EEE-FN1J101P, des borniers Phoenix 1704936 et 1868076, de L1 et de L2.
 3. À l'assembleur : fichier d'achat, fichier de placement, plan de montage. Vérifier avec lui, sur son écran, le sens de chaque pièce polarisée.
 4. Compiler le micrologiciel de cette branche, puis suivre la procédure d'essai dans l'ordre.
